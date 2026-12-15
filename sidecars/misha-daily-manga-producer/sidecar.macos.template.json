@@ -1,0 +1,28 @@
+{
+  "builtin": "schedule",
+  "args": [
+    "CRON_TZ=Asia/Ho_Chi_Minh 30 17 * * *",
+    "agentapi",
+    "new-conversation",
+    "--",
+    "[TỰ ĐỘNG 17:30 HẰNG NGÀY (macOS Apple Silicon) — MISHA TÓM TẮT: SẢN XUẤT FULL TRỌN BỘ BẰNG BỘ ĐÔI 2 SKILL (AL-ANIME-SCRIPTWRITER + MANGA-RECAP) & HẸN LỊCH YOUTUBE 11:30 SÁNG MAI]\nThực hiện tuần tự đúng quy trình phối hợp 2 giai đoạn độc lập (đọc cả {{HOME}}/.gemini/config/skills/al-anime-scriptwriter/SKILL.md và {{HOME}}/.gemini/config/skills/manga-recap/SKILL.md trước khi làm; dùng Python venv {{HOME}}/.gemini/tools/rea-video/.venv/bin/python cho pipeline sản xuất và {{HOME}}/.gemini/tools/youtube-browser/.venv/bin/python cho CloakBrowser; tuyệt đối không dùng Gemini API key):\n1. Lấy job tiếp theo từ hàng đợi:\n   \"{{HOME}}/.gemini/tools/rea-video/.venv/bin/python\" \"{{FACTORY_DIR}}/misha-tom-tat/_automation/scripts/queue_manager.py\" next --claim\n   Nếu ok === false (không còn job hoặc locked_by_batch === true), báo cáo ngắn gọn và dừng.\n2. Tải toàn bộ chương còn thiếu (giữ nguyên cache đã tải, bật --no-sheets vì Giai đoạn 1 tự tạo tờ đọc 2x2 Ultra-HD):\n   \"{{HOME}}/.gemini/tools/rea-video/.venv/bin/python\" \"{{HOME}}/.gemini/config/skills/manga-recap/scripts/fetch_series_chapters.py\" \"<job.seed_url>\" -o \"<job.chapters_dir>\" --chapters all --delay 1.1 --img-workers 6 --no-sheets\n   Nếu chưa có <job.cover_image>, copy trang bìa ch_001/pages/page_001.jpg làm cover.jpg. Sau đó chạy queue_manager.py init-chunks <job.id> --total-chapters <N> --chunk-size 5.\n3. Xử lý tuần tự từng chunk 5 chương còn pending trong state.json (mỗi chunk chạy qua 1 subagent độc lập để ngữ cảnh luôn nhẹ, nối tiếp mượt từ last_summary):\n   - [GIAI ĐOẠN 1 — al-anime-scriptwriter]:\n     + Chạy prepare_manga_pages.py \"<job.chapters_dir>\" --chapters \"<start>-<end>\" -o \"<chunk_dir>/stage1_al\" --direction <rtl|ltr>.\n     + Dùng read_file đọc toàn bộ tờ đọc 2x2 Ultra-HD trong <chunk_dir>/stage1_al/reading_sheets/.\n     + Lập story_ledger.md (Accordion Pacing S/A/B) và viết kịch bản al_script.md có thẻ ẩn <!-- COVER: ch_xxx -->.\n     + BẮT BUỘC chạy audit_al_script.py đạt PASSED 100% (exit code 0) rồi mới sang Giai đoạn 2.\n   - [GIAI ĐOẠN 2 — manga-recap]:\n     + Chuyển al_script.md đã duyệt sang panel_plan.json và script.md (mỗi vế // <= 18 từ khớp 1-1 khung tranh; watermark: Misha, watermark_logo: {{FACTORY_DIR}}/misha-tom-tat/misha_branding/misha_tom_tat_logo.png, ref_audio: {{HOME}}/.gemini/config/skills/manga-recap/assets/voices/my_voice_profile.json, tts_rate: -3%, sentence_pause_sec: 0.28, clause_pause_sec: 0.09; chỉ chunk_01 có [HOOK] và chỉ chunk cuối có [OUTRO]).\n     + Chạy extract_selected_panels.py -> soi mắt _preview_sheet xác nhận chuẩn khung, sạch chữ bóng thoại.\n     + Chạy script_to_storyboard.py --strict --max-words 18 -> render_recap.py (Apple Silicon VideoToolbox h264_videotoolbox) xuất <work_dir>/output/<chunk_id>.mp4 -> ghi checkpoint queue_manager.py chunk-done và dọn tạm reading_sheets/selected_panels/_tts.\n4. Khi 100% chunk hoàn tất:\n   - Ghép liền mạch bằng concat_arcs.py --max-third-drift 0.35 thành <work_dir>/output/<job_id>_full_misha.mp4 kèm --qc-sheet <work_dir>/output/qc_master.jpg và soi mắt qc_master.jpg.\n   - Vẽ artwork thumbnail 16:9 độc bản bằng subagent image-generator -> chạy build_youtube_pack.py gắn huy hiệu Misha + 'TÓM TẮT FULL XX PHÚT' -> soi mắt chấm điểm CTR.\n   - Gọi queue_manager.py mark-ready -> upload & hẹn lịch 11:30 sáng tiếp theo qua CloakBrowser (\"{{HOME}}/.gemini/tools/youtube-browser/.venv/bin/python\" \"{{FACTORY_DIR}}/misha-tom-tat/_automation/scripts/youtube_cloak_uploader.py\" --upload <job.id>) -> mở ảnh log xác nhận -> chạy queue_manager.py cleanup-intermediates <job.id>.\n5. Báo cáo ngắn gọn tiếng Việt kết quả xuất bản."
+  ],
+  "restart_policy": "always",
+  "display_name": "Misha Daily Manga Recap Producer (17:30 macOS)",
+  "description": "Every day at 17:30 (Asia/Ho_Chi_Minh) on macOS Apple Silicon, produces the next full manga series using the 2-skill pipeline (al-anime-scriptwriter + manga-recap VideoToolbox) and schedules it on YouTube Studio via CloakBrowser.",
+  "agent_permissions": {
+    "workspace_uris": [
+      "file://{{FACTORY_DIR}}/misha-tom-tat",
+      "file://{{HOME}}/.gemini/config/skills"
+    ],
+    "access_grants": [
+      "command({{HOME}}/.gemini/tools/rea-video/.venv/bin/python)",
+      "command({{HOME}}/.gemini/tools/youtube-browser/.venv/bin/python)",
+      "command(ffmpeg)",
+      "command(ffprobe)",
+      "read_file({{HOME}}/.gemini/config/skills)",
+      "read_file({{FACTORY_DIR}}/misha-tom-tat)",
+      "write_file({{FACTORY_DIR}}/misha-tom-tat)"
+    ]
+  }
+}

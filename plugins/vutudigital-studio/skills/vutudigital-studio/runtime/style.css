@@ -1,0 +1,376 @@
+:root {
+  --bg-paper: #F2EDE2;
+  --bg-card: #FFFDF8;
+  --ink: #1A1A1A;
+  --text-muted: #6E685F;
+  --vutu-yellow: #F7DF4B;
+  --vutu-lavender: #B9AEFA;
+  --vutu-lavender-soft: #DCD6FF;
+  --vutu-mint: #98E4CC;
+  --vutu-coral: #F6AFA2;
+  --vutu-red: #EB6A50;
+  --vutu-blue: #5263F3;
+  --font-head: 'Be Vietnam Pro', 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif;
+  --font-serif: 'Times New Roman', 'Palatino Linotype', serif;
+  --font-body: 'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif;
+  --font-mono: 'Consolas', 'Courier New', monospace;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+html, body {
+  width: 1080px;
+  height: 1920px;
+  overflow: hidden;
+  background: var(--bg-paper);
+  color: var(--ink);
+  font-family: var(--font-body);
+  -webkit-font-smoothing: antialiased;
+}
+
+#stage {
+  position: relative;
+  width: 1080px;
+  height: 1920px;
+  background: var(--bg-paper);
+  overflow: hidden;
+}
+
+/* Warm notebook dot-grid texture */
+.dot-grid {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background-image: radial-gradient(rgba(112, 102, 86, 0.24) 1.8px, transparent 1.8px);
+  background-size: 26px 26px;
+  z-index: 1;
+}
+
+/* 4 Signature Corner Neo-Brutalist Pastel Circles (Exact VUTU Proportions) */
+.corner-dot {
+  position: absolute;
+  border-radius: 50%;
+  border: 3px solid var(--ink);
+  pointer-events: none;
+  z-index: 4;
+}
+.corner-dot.tl {
+  width: 210px; height: 210px;
+  left: -56px; top: -36px;
+  background: var(--vutu-coral);
+}
+.corner-dot.tr {
+  width: 154px; height: 154px;
+  right: -22px; top: 68px;
+  background: var(--vutu-lavender);
+}
+.corner-dot.bl {
+  width: 148px; height: 148px;
+  left: 44px; bottom: 20px;
+  background: var(--vutu-yellow);
+}
+.corner-dot.br {
+  width: 184px; height: 184px;
+  right: -20px; bottom: 10px;
+  background: var(--vutu-mint);
+}
+
+/* Top Brand & Step Header Bar (Reels Safe Zone) */
+.vutu-header {
+  position: absolute;
+  top: 158px;
+  left: 64px;
+  right: 64px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  z-index: 40;
+  pointer-events: none;
+}
+.brand-cluster {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+.brand-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 20px;
+  background: var(--bg-card);
+  border: 2.5px solid var(--ink);
+  border-radius: 999px;
+  box-shadow: 3px 3px 0 var(--ink);
+  font-family: var(--font-head);
+  font-weight: 900;
+  font-size: 23px;
+  letter-spacing: 0.02em;
+  color: var(--ink);
+}
+.brand-logo-blocks {
+  display: inline-grid;
+  grid-template-columns: 10px 10px;
+  gap: 2px;
+}
+.brand-logo-blocks span {
+  width: 10px; height: 10px;
+  border: 1.5px solid var(--ink);
+  border-radius: 2px;
+  display: block;
+}
+.brand-ai-tag {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 7px 16px;
+  background: var(--vutu-yellow);
+  border: 2.5px solid var(--ink);
+  border-radius: 999px;
+  box-shadow: 3px 3px 0 var(--ink);
+  font-family: var(--font-head);
+  font-weight: 900;
+  font-size: 21px;
+  color: var(--ink);
+}
+.step-counter-pill {
+  padding: 8px 22px;
+  background: var(--ink);
+  color: #FFFFFF;
+  border-radius: 999px;
+  font-family: var(--font-head);
+  font-weight: 800;
+  font-size: 23px;
+  letter-spacing: 0.02em;
+}
+
+/* Main Content Stage inside Reels Safe Zone */
+#scene-root {
+  position: absolute;
+  inset: 0;
+  z-index: 15;
+}
+.scene-layer {
+  position: absolute;
+  left: 64px;
+  right: 64px;
+  top: 256px;
+  bottom: 390px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+body.no-hardsub .scene-layer {
+  top: 244px;
+  bottom: 224px;
+}
+body.no-hardsub.has-top-vf .scene-layer {
+  top: 382px;
+  bottom: 196px;
+}
+
+/* Upper Editorial Viewfinder L-Bracket Kinetic Headline (Matches viral 51K/87K top-zone choreography) */
+.top-viewfinder-wrap {
+  position: absolute;
+  left: 66px;
+  right: 66px;
+  top: 224px;
+  min-height: 118px;
+  padding: 14px 28px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  z-index: 45;
+  pointer-events: none;
+}
+
+/* Core Neo-Brutalist Primitives */
+.nb-card {
+  background: var(--bg-card);
+  border: 3px solid var(--ink);
+  border-radius: 24px;
+  box-shadow: 7px 7px 0 var(--ink);
+  color: var(--ink);
+}
+
+.nb-pill {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 10px 26px;
+  border: 3px solid var(--ink);
+  border-radius: 18px;
+  box-shadow: 5px 5px 0 var(--ink);
+  font-family: var(--font-head);
+  font-weight: 900;
+  color: var(--ink);
+  background: var(--vutu-yellow);
+}
+.nb-pill.round { border-radius: 999px; }
+.nb-pill.yellow { background: var(--vutu-yellow); }
+.nb-pill.lavender { background: var(--vutu-lavender); }
+.nb-pill.mint { background: var(--vutu-mint); }
+.nb-pill.coral { background: var(--vutu-coral); }
+.nb-pill.red { background: var(--vutu-red); color: #FFFFFF; }
+.nb-pill.blue { background: var(--vutu-blue); color: #FFFFFF; }
+.nb-pill.white { background: var(--bg-card); }
+.nb-pill.dark { background: var(--ink); color: #FFFFFF; box-shadow: none; }
+
+.serif-italic {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-weight: 700;
+}
+
+.vutu-title {
+  font-family: var(--font-head);
+  font-weight: 900;
+  font-size: 60px;
+  line-height: 1.16;
+  color: var(--ink);
+  text-align: center;
+  letter-spacing: -0.02em;
+}
+
+/* Inline Serif Oval / Pill Emphasis in Titles */
+.oval-accent {
+  display: inline-block;
+  padding: 2px 24px 6px 24px;
+  background: var(--vutu-yellow);
+  border: 3px solid var(--ink);
+  border-radius: 999px;
+  box-shadow: 4px 4px 0 var(--ink);
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-weight: 700;
+}
+
+/* Bottom Viewfinder L-Bracket / Active-Word Pill Subtitle System */
+.viewfinder-caption-wrap {
+  position: absolute;
+  left: 66px;
+  right: 66px;
+  bottom: 244px;
+  min-height: 120px;
+  padding: 18px 28px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  z-index: 55;
+  pointer-events: none;
+}
+.viewfinder-caption-wrap.karaoke-mode .vf-corner {
+  display: none;
+}
+.karaoke-line {
+  font-family: var(--font-head);
+  font-weight: 900;
+  font-size: 38px;
+  line-height: 1.45;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px 14px;
+  justify-content: center;
+  align-items: center;
+}
+.kw-past { color: var(--ink); }
+.kw-future { color: #AAA396; }
+.kw-active-pill {
+  display: inline-block;
+  padding: 4px 18px 6px 18px;
+  background: var(--vutu-yellow);
+  border: 3px solid var(--ink);
+  border-radius: 12px;
+  box-shadow: 4px 4px 0 var(--ink);
+  color: var(--ink);
+  transform: scale(1.07);
+}
+.kw-active-pill.alt {
+  background: var(--vutu-lavender-soft);
+}
+.vf-corner {
+  position: absolute;
+  width: 24px;
+  height: 24px;
+  border-color: var(--vutu-red);
+  border-style: solid;
+}
+.vf-corner.tl { top: 0; left: 0; border-width: 4px 0 0 4px; }
+.vf-corner.tr { top: 0; right: 0; border-width: 4px 4px 0 0; }
+.vf-corner.bl { bottom: 0; left: 0; border-width: 0 0 4px 4px; }
+.vf-corner.br { bottom: 0; right: 0; border-width: 0 4px 4px 0; }
+
+.vf-text {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-weight: 700;
+  font-size: 38px;
+  line-height: 1.38;
+  color: var(--ink);
+}
+.vf-kw-pill {
+  display: inline-block;
+  font-family: var(--font-head);
+  font-style: normal;
+  font-weight: 900;
+  font-size: 33px;
+  line-height: 1.15;
+  padding: 4px 16px 6px 16px;
+  margin: 0 4px;
+  background: var(--vutu-yellow);
+  border: 2.5px solid var(--ink);
+  border-radius: 11px;
+  box-shadow: 3px 3px 0 var(--ink);
+  color: var(--ink);
+  vertical-align: baseline;
+}
+.vf-kw-pill.lavender { background: var(--vutu-lavender-soft); }
+
+/* Optional Bottom Black Marquee Ticker (Sample 02 109K Style) */
+.vutu-marquee {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 176px;
+  height: 54px;
+  background: var(--ink);
+  border-top: 3px solid var(--ink);
+  border-bottom: 3px solid var(--ink);
+  display: none;
+  align-items: center;
+  overflow: hidden;
+  z-index: 52;
+}
+.vutu-marquee.visible { display: flex; }
+.vutu-marquee-track {
+  white-space: nowrap;
+  font-family: var(--font-head);
+  font-weight: 900;
+  font-size: 26px;
+  letter-spacing: 0.06em;
+  color: var(--vutu-yellow);
+}
+.vutu-marquee-track .diamond {
+  color: var(--vutu-red);
+  margin: 0 16px;
+}
+
+/* Signature Slanted Diagonal Pastel Curtain Wipe Transition */
+.diagonal-wipe-layer {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 90;
+  overflow: hidden;
+}
+.diagonal-curtain {
+  position: absolute;
+  top: -120px;
+  bottom: -120px;
+  width: 1520px;
+  background: var(--vutu-yellow);
+  border-left: 5px solid var(--ink);
+  border-right: 5px solid var(--ink);
+  transform: translateX(1400px) skewX(-13deg);
+}

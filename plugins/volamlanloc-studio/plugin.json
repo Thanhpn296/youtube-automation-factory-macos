@@ -1,0 +1,12 @@
+{
+  "name": "volamlanloc-studio",
+  "displayName": "Võ Lâm Lăn Lóc — Hoạt Hình Lật Đật Studio",
+  "version": "1.0.0",
+  "description": "Bộ đôi Skill sản xuất video tóm tắt tiểu thuyết kiếm hiệp Kim Dung / dã sử Trung Quốc & bảng xếp hạng võ lâm chuẩn 100% phong cách kênh 'Võ Lâm Lăn Lóc' (@VoLamLanLoc): (1) volamlanloc-scriptwriter nghiên cứu nguyên tác, đối chiếu chính sử, khóa Sổ Cái Đồng Bộ Nhân Vật và viết lời bình 'mình - bạn' tốc độ 240 âm tiết/phút pha hài tỉnh bơ; (2) volamlanloc-studio dựng Hoạt Hình Lật Đật Vector/SVG 1920x1080 @ 24fps đồng bộ nhân vật tuyệt đối 100% xuyên suốt cả tập 30-54 phút và toàn vũ trụ Kim Dung, bậc thang cấp bậc Zero-Spoiler (dấu ?) và nhạc nền đa tâm trạng -14.0 LUFS.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Viết kịch bản tóm tắt kiếm hiệp phong cách Võ Lâm Lăn Lóc kèm sổ cái đồng bộ nhân vật",
+    "Làm bảng xếp hạng Top Ác Nhân / Cao Thủ Kim Dung chuẩn hoạt hình lật đật Võ Lâm Lăn Lóc",
+    "Dựng video hoạt hình lật đật 1080p 24fps đồng bộ nhân vật từ kịch bản Võ Lâm Lăn Lóc"
+  ]
+}

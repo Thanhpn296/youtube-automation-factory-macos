@@ -1,0 +1,41 @@
+{
+  "topic": "Vì Sao Git Lưu Toàn Bộ Lịch Sử Dự Án Mà Vẫn Nhẹ Tênh?",
+  "voice": "vi-VN-NamMinhNeural",
+  "rate": "+7%",
+  "pause_sentence": 0.28,
+  "pause_section": 0.22,
+  "sections": [
+    {"id": "hook", "title": "Nghịch lý ảnh chụp của Git", "sentences": [
+      "Hầu hết lập trình viên đều tin vào một điều nghe rất hợp lý: mỗi lần bạn gõ lệnh git commit, Git chỉ lưu lại vài dòng mã vừa thay đổi để tiết kiệm ổ cứng.",
+      "Nhưng sự thật lại ngược hoàn toàn.",
+      "Theo sách chính thức Pro Git, mỗi lần commit, Git không hề lưu chênh lệch, mà chụp lại nguyên trạng toàn bộ dự án của bạn.",
+      "Nghe tới đây chắc hẳn bạn sẽ nghĩ ổ cứng sớm muộn cũng nổ tung.",
+      {"text": "Thế nhưng toàn bộ kho lịch sử hơn 40 triệu dòng mã và hơn 1 triệu lượt commit của nhân Linux chỉ nặng khoảng 2,5 đến 3 GB, nhẹ hơn cả một bộ phim 4K.", "say": "Thế nhưng toàn bộ kho lịch sử hơn bốn mươi triệu dòng mã và hơn một triệu lượt commit của nhân Linux chỉ nặng khoảng hai phẩy năm đến ba ghi ga bai, nhẹ hơn cả một bộ phim bốn ca."}
+    ]},
+    {"id": "snap", "title": "Cách ảnh chụp không tốn chỗ", "sentences": [
+      "Bí mật nằm ở cách Git nhìn dữ liệu không giống bất kỳ hệ thống cũ nào.",
+      "Với Git, mỗi tệp mã nguồn được băm thành một mã định danh duy nhất dựa trên chính nội dung của nó, gọi là blob.",
+      "Khi bạn sửa một tệp trong dự án gồm cả trăm tệp, Git chỉ tạo đúng một bản chụp mới cho tệp vừa sửa.",
+      "Chín mươi chín tệp còn lại không hề bị nhân bản, mà chỉ trỏ lại bằng một đường dẫn siêu nhẹ về bản cũ.",
+      "Nhờ thiết kế ảnh chụp này, việc rẽ nhánh hay quay ngược thời gian diễn ra gần như tức thì, không phải chạy lại hàng nghìn bản vá như trước đây."
+    ]},
+    {"id": "pack", "title": "Tầng nén bí mật dưới nền", "sentences": [
+      "Nhưng vẫn còn một câu hỏi: nếu bạn sửa đi sửa lại một tệp dài một nghìn dòng cả trăm lần, chẳng lẽ Git vẫn giữ nguyên một trăm bản sao đầy đủ?",
+      "Ban đầu đúng là như vậy, mỗi bản là một tệp rời nén bằng zlib nằm trong thư mục chấm git.",
+      "Nhưng định kỳ, hoặc khi bạn chạy lệnh git gc và đẩy mã lên máy chủ, Git âm thầm gom toàn bộ tệp rời ấy vào một khối gọi là packfile.",
+      "Bên trong khối này, Git giữ lại một bản hoàn chỉnh, còn các phiên bản gần giống nhau chỉ lưu phần chênh lệch nhỏ xíu gọi là delta, rồi nén thêm một lớp nữa.",
+      "Nói cách khác, ở bề mặt bạn nhận được sự đơn giản và tốc độ của ảnh chụp, còn dưới đáy ổ đĩa bạn vẫn có độ gọn gàng của nén chênh lệch."
+    ]},
+    {"id": "limit", "title": "Khi nào Git đầu hàng?", "sentences": [
+      "Ủa, nghe thần kỳ vậy, sao có những dự án chỉ vài tháng mà thư mục git đã phình lên hàng chục ghi ga bai?",
+      "Đó chính là giới hạn cố hữu mà sự tỉnh táo kỹ thuật luôn nhắc chúng ta.",
+      "Cơ chế nén chênh lệch của Git chỉ cực mạnh với tệp văn bản mã nguồn.",
+      "Nếu bạn ném ảnh thiết kế, video hay trọng số mô hình trí tuệ nhân tạo vào kho mã, chỉ một thay đổi nhỏ cũng làm dữ liệu nhị phân biến dạng hoàn toàn, khiến nén chênh lệch gần như vô tác dụng.",
+      "Với những tệp nặng như vậy, bạn cần tách chúng ra kho ngoài bằng Git LFS thay vì nhồi thẳng vào lịch sử commit."
+    ]},
+    {"id": "close", "title": "Kết", "sentences": [
+      "Thiết kế của Git cho thấy một tư duy kỹ thuật rất đẹp: tách riêng mô hình tư duy đơn giản cho con người và lớp tối ưu phức tạp cho máy móc.",
+      "Cảm ơn bạn đã xem, hẹn gặp lại trong video tiếp theo."
+    ]}
+  ]
+}

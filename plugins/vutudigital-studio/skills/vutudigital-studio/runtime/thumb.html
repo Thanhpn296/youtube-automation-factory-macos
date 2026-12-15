@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      width: 1080px; height: 1920px; overflow: hidden;
+      background: #F2EDE2; color: #1A1A1A;
+      font-family: 'Be Vietnam Pro', 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif;
+      position: relative;
+    }
+    .dot-grid {
+      position: absolute; inset: 0;
+      background-image: radial-gradient(rgba(112, 102, 86, 0.25) 1.8px, transparent 1.8px);
+      background-size: 26px 26px;
+    }
+    .c-dot { position: absolute; border-radius: 50%; border: 3px solid #1A1A1A; }
+    .c-dot.tl { width: 138px; height: 138px; left: -18px; top: 28px; background: #F6AFA2; }
+    .c-dot.tr { width: 92px; height: 92px; right: 36px; top: 82px; background: #B9AEFA; }
+    .c-dot.bl { width: 98px; height: 98px; left: 40px; bottom: 54px; background: #98E4CC; }
+    .c-dot.br { width: 136px; height: 136px; right: 28px; bottom: 44px; background: #F7DF4B; }
+    .top-bar {
+      position: absolute; top: 180px; left: 0; right: 0;
+      display: flex; justify-content: center; align-items: center; gap: 10px;
+    }
+    .brand-pill {
+      padding: 10px 24px; background: #FFFDF8; border: 3px solid #1A1A1A;
+      border-radius: 999px; box-shadow: 4px 4px 0 #1A1A1A;
+      font-weight: 900; font-size: 25px;
+    }
+    .ai-pill {
+      padding: 9px 18px; background: #B9AEFA; border: 3px solid #1A1A1A;
+      border-radius: 999px; box-shadow: 4px 4px 0 #1A1A1A;
+      font-weight: 900; font-size: 23px;
+    }
+    .center-wrap {
+      position: absolute; left: 68px; right: 68px; top: 310px; bottom: 260px;
+      display: flex; flex-direction: column; align-items: center; justify-content: center;
+      text-align: center; gap: 28px;
+    }
+    .stamp {
+      padding: 10px 28px; background: #EB6A50; color: #FFF;
+      border: 3px solid #1A1A1A; border-radius: 999px; box-shadow: 4px 4px 0 #1A1A1A;
+      font-weight: 900; font-size: 28px; transform: rotate(4deg);
+    }
+    .kicker-pill {
+      padding: 10px 28px; background: #DCD6FF; color: #1A1A1A;
+      border: 3px solid #1A1A1A; border-radius: 999px; box-shadow: 4px 4px 0 #1A1A1A;
+      font-family: 'Times New Roman', serif; font-style: italic; font-weight: 700; font-size: 32px;
+    }
+    .l1 {
+      font-weight: 900; font-size: 68px; line-height: 1.16; color: #1A1A1A;
+      letter-spacing: -0.02em;
+    }
+    .l2-pill {
+      display: inline-block; padding: 14px 36px;
+      background: #F7DF4B; border: 4px solid #1A1A1A; border-radius: 24px;
+      box-shadow: 8px 8px 0 #1A1A1A;
+      font-weight: 900; font-size: 66px; line-height: 1.14;
+      transform: rotate(-1.5deg);
+    }
+    .sub-box {
+      position: relative; margin-top: 18px; padding: 26px 38px; width: 100%;
+    }
+    .vf { position: absolute; width: 26px; height: 26px; border-color: #EB6A50; border-style: solid; }
+    .vf.tl { top: 0; left: 0; border-width: 4px 0 0 4px; }
+    .vf.tr { top: 0; right: 0; border-width: 4px 4px 0 0; }
+    .vf.bl { bottom: 0; left: 0; border-width: 0 0 4px 4px; }
+    .vf.br { bottom: 0; right: 0; border-width: 0 4px 4px 0; }
+    .sub-txt {
+      font-family: 'Times New Roman', serif; font-style: italic; font-weight: 700;
+      font-size: 40px; line-height: 1.34; color: #1A1A1A;
+    }
+    .mascot {
+      max-height: 360px; object-fit: contain; filter: drop-shadow(5px 6px 0 rgba(26,26,26,0.22));
+    }
+    .chips-row {
+      display: flex; gap: 18px; flex-wrap: wrap; justify-content: center; margin-top: 10px;
+    }
+    .chip {
+      padding: 12px 26px; border: 3px solid #1A1A1A; border-radius: 999px;
+      box-shadow: 4px 4px 0 #1A1A1A; font-weight: 900; font-size: 28px;
+    }
+  </style>
+</head>
+<body>
+  <div class="dot-grid"></div>
+  <div class="c-dot tl"></div>
+  <div class="c-dot tr"></div>
+  <div class="c-dot bl"></div>
+  <div class="c-dot br"></div>
+  <div class="top-bar">
+    <div class="brand-pill" id="brand">MISHA AI</div>
+    <div class="ai-pill">AI</div>
+  </div>
+  <div class="center-wrap">
+    <div id="tag" class="kicker-pill"></div>
+    <div id="stamp" class="stamp"></div>
+    <img id="mascot" class="mascot" src="" style="display:none;">
+    <div id="l1" class="l1"></div>
+    <div id="l2" class="l2-pill"></div>
+    <div id="sub-wrap" class="sub-box" style="display:none;">
+      <span class="vf tl"></span><span class="vf tr"></span>
+      <span class="vf bl"></span><span class="vf br"></span>
+      <div id="sub" class="sub-txt"></div>
+    </div>
+    <div id="chips" class="chips-row"></div>
+  </div>
+  <script src="episode_data.js"></script>
+  <script>
+    const spec = window.EPISODE_SPEC || {};
+    const th = spec.thumbnail || {};
+    document.getElementById("brand").textContent = (spec.meta && spec.meta.brandName) || "MISHA AI";
+    const tagEl = document.getElementById("tag");
+    if (th.topTag) tagEl.textContent = th.topTag; else tagEl.style.display = "none";
+    const stEl = document.getElementById("stamp");
+    if (th.stampText) stEl.textContent = th.stampText; else stEl.style.display = "none";
+    const mEl = document.getElementById("mascot");
+    if (th.mascot || th.bgPhoto) { mEl.src = th.mascot || th.bgPhoto; mEl.style.display = "block"; }
+    document.getElementById("l1").textContent = th.line1 || "";
+    document.getElementById("l2").textContent = th.line2 || "";
+    if (th.subtitle) {
+      document.getElementById("sub-wrap").style.display = "block";
+      document.getElementById("sub").textContent = th.subtitle;
+    }
+    const chips = th.chips || [];
+    const cols = ["#98E4CC", "#B9AEFA", "#F6AFA2"];
+    document.getElementById("chips").innerHTML = chips.map((c, i) =>
+      `<span class="chip" style="background:${cols[i % cols.length]};">${c}</span>`
+    ).join("");
+    window.__thumbReady = true;
+  </script>
+</body>
+</html>

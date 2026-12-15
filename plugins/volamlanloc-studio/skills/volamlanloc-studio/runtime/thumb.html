@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body {
+      width: 1280px;
+      height: 720px;
+      overflow: hidden;
+      font-family: 'Segoe UI', 'Be Vietnam Pro', Arial, sans-serif;
+      background: #D4A875;
+    }
+    #thumb-root {
+      position: relative;
+      width: 1280px;
+      height: 720px;
+      overflow: hidden;
+    }
+      .thumb-title-box {
+      position: absolute;
+      top: 16px;
+      left: 50%;
+      transform: translateX(-50%);
+      text-align: center;
+      width: 1200px;
+      z-index: 20;
+    }
+    .thumb-top-tag {
+      display: inline-block;
+      background: #9E2A22;
+      color: #FFF6D6;
+      border: 4px solid #2B211B;
+      border-radius: 14px;
+      padding: 6px 24px;
+      font-size: 28px;
+      font-weight: 900;
+      letter-spacing: 1px;
+      margin-bottom: 10px;
+      box-shadow: 0 5px 0 #2B211B;
+    }
+    .thumb-line1 {
+      font-size: 76px;
+      font-weight: 900;
+      color: #FFD54F;
+      line-height: 1.06;
+      paint-order: stroke fill;
+      -webkit-text-stroke: 15px #2B1D14;
+      text-shadow: 0 7px 0 #2B1D14;
+    }
+    .thumb-line2 {
+      font-size: 56px;
+      font-weight: 900;
+      color: #FFFFFF;
+      line-height: 1.12;
+      margin-top: 6px;
+      paint-order: stroke fill;
+      -webkit-text-stroke: 12px #2B1D14;
+      text-shadow: 0 5px 0 #2B1D14;
+    }
+  </style>
+</head>
+<body>
+  <div id="thumb-root"></div>
+  <script src="character_bible.js"></script>
+  <script src="episode_data.js"></script>
+  <script src="runtime/character_rig.js"></script>
+  <script>
+    (function() {
+      const spec = window.EPISODE_SPEC || {};
+      const th = spec.thumbnail || {};
+      const bible = (window.CHARACTER_BIBLE && window.CHARACTER_BIBLE.characters) || {};
+      const castIds = th.characters || Object.keys(bible).slice(0, 3);
+      const parodyTags = th.parodyLabels || {};
+
+      const xs = castIds.length === 1 ? [640] : (castIds.length === 2 ? [400, 880] : [280, 640, 1000]);
+      const ctx = { resolveCue: () => 0, isAudioActiveAt: () => false, visualLead: 0 };
+      let actorsSvg = "";
+      castIds.slice(0, 3).forEach((cid, i) => {
+        actorsSvg += window.VLL_RIG.renderLatDatActorSVG({
+          char_id: cid,
+          x: xs[i],
+          y: 710,
+          scale: 0.87,
+          expression: i === 1 ? "angry" : (i === 0 ? "scheming" : "shocked"),
+          label: parodyTags[cid] || (bible[cid] && bible[cid].display_name) || cid
+        }, 1.2, 0, ctx);
+      });
+
+      document.getElementById("thumb-root").innerHTML = `
+        <svg width="1280" height="720" viewBox="0 0 1280 720">
+          <defs>
+            <radialGradient id="gThumb" cx="50%" cy="52%" r="65%">
+              <stop offset="0%" stop-color="#F5D393"/>
+              <stop offset="100%" stop-color="#B97A3E"/>
+            </radialGradient>
+          </defs>
+          <rect width="1280" height="720" fill="url(#gThumb)"/>
+          <polygon points="0,720 260,390 540,720" fill="#9E6530" opacity="0.35"/>
+          <polygon points="720,720 1040,360 1280,720" fill="#9E6530" opacity="0.35"/>
+          <rect x="0" y="650" width="1280" height="70" fill="#8C5828" stroke="#2D2520" stroke-width="4"/>
+          ${actorsSvg}
+        </svg>
+        <div class="thumb-title-box">
+          ${th.topTag ? `<div class="thumb-top-tag">${th.topTag}</div>` : ""}
+          <div class="thumb-line1">${th.line1 || (spec.meta && spec.meta.title) || "VÕ LÂM LĂN LÓC"}</div>
+          ${th.line2 ? `<div class="thumb-line2">${th.line2}</div>` : ""}
+        </div>
+      `;
+      window.__thumbReady = true;
+    })();
+  </script>
+</body>
+</html>

@@ -1,0 +1,116 @@
+{
+  "channel_name": "Võ Lâm Lăn Lóc",
+  "channel_slug": "volamlanloc",
+  "workflow_mode": "modular_svg_lat_dat_puppet_animation",
+  "target_episode_format": "longform_10_54m_plus_focused_arc",
+  "target_syllables_per_min": 240.0,
+  "median_sentence_words": 17.0,
+  "p25_sentence_words": 12.0,
+  "p75_sentence_words": 22.0,
+  "max_sentence_words": 34,
+  "self_pronoun": "mình",
+  "audience_pronouns": [
+    "bạn",
+    "mọi người"
+  ],
+  "forbidden_self_pronouns": [
+    "tại hạ",
+    "tiểu đệ",
+    "bổn tọa",
+    "lão nạp",
+    "tôi",
+    "ad",
+    "admin"
+  ],
+  "forbidden_audience_pronouns": [
+    "chư vị bằng hữu",
+    "chư vị huynh đệ",
+    "các sếp",
+    "các bro",
+    "quý vị và các bạn"
+  ],
+  "forbidden_phrases_regex": [
+    "\\btại\\s+hạ\\b",
+    "\\bchư\\s+vị\\s+(?:bằng\\s+hữu|huynh\\s+đệ|anh\\s+hùng)\\b",
+    "\\bcác\\s+sếp\\b",
+    "\\bcác\\s+bro\\b",
+    "\\bxin\\s+chào\\s+quý\\s+vị\\b",
+    "\\btrong\\s+kỷ\\s+nguyên\\b"
+  ],
+  "signature_bridges": [
+    "Rồi, vào chuyện luôn.",
+    "Bắt đầu thôi.",
+    "Để hiểu vì sao",
+    "mình phải lùi lại từ đầu",
+    "Mình kể từ từ tới cuối video sẽ rõ.",
+    "chỗ nào lệch so với sử mình sẽ nói rõ",
+    "chỗ nào phim khác truyện mình sẽ nói",
+    "Riêng mình thì vẫn nhớ",
+    "Còn mình thì nghĩ",
+    "Nhìn lại cả danh sách, mình thấy một quy luật",
+    "Bình luận cho mình biết nhé"
+  ],
+  "discovered_archetypes": [
+    {
+      "id": "full_novel_chronicle",
+      "name": "Tóm Tắt Trọn Bộ Tiểu Thuyết Kiếm Hiệp / Dã Sử (25–54 phút · 10–16 chương)",
+      "min_words": 5800,
+      "max_words": 12800,
+      "median_words": 8800,
+      "median_duration_sec": 2200.0,
+      "structure": [
+        "Mở đầu (0:00–0:55): Đóng băng khoảnh khắc bi tráng đỉnh điểm (Đình Phong Ba / Nhạn Môn Quan / Đoạn Trường Nhai) HOẶC Chân dung nghịch lý hài hước (Vi Tiểu Bảo / Quách Tĩnh) -> Nêu tên truyện, năm Kim Dung viết, bản phim tuổi thơ quen thuộc ở VN, treo câu hỏi ý nghĩa tên truyện -> 'Rồi, vào chuyện luôn.'",
+        "Thân bài 10–14 chương theo trình tự nhân quả nguyên tác: Mật độ 3 phần Đầu:Giữa:Cuối giữ đều 1.00:1.00:1.00, không tóm lướt đoạn cuối. Đan xen hài tỉnh bơ hiện đại và ghi chú rõ chỗ nào tiểu thuyết khác chính sử hoặc khác phim.",
+        "Kết bài (45–60s cuối): Giải mã ý nghĩa sâu xa của tên truyện / điển tích đời thật (như bánh quẩy Du Tạc Cối) + 1 câu hỏi chọn phe/nhân vật mời bình luận ('... Bình luận cho mình biết nhé.') + 1 suy ngẫm lắng đọng ('Riêng mình thì vẫn nhớ...' hoặc 'Còn mình thì nghĩ...')."
+      ]
+    },
+    {
+      "id": "sect_or_lore_hierarchy",
+      "name": "Giải Phẫu Cấp Bậc Môn Phái / Hệ Thống Giang Hồ (14–22 phút · Leo Từ Chân Núi Lên Đỉnh)",
+      "min_words": 3200,
+      "max_words": 5400,
+      "median_words": 4400,
+      "median_duration_sec": 1120.0,
+      "structure": [
+        "Mở đầu bằng 1 biến cố quyền lực chấn động của môn phái -> Đặt 3–4 câu hỏi tò mò ('Có bao nhiêu bậc? Túi vải nghĩa là gì? Ai nắm quyền thật?') -> Nêu các bộ truyện tham chiếu.",
+        "Ba luật nền tảng cần nhớ -> Leo từng bậc từ thấp lên cao (Zero-Spoiler, tới đâu mở bậc đó), xen kẽ các mục bóc tách tin đồn 'Giang hồ đồn: ...?' và đối chiếu lịch sử đời thật.",
+        "Kết bài: Triết lý chiếc ghế quyền lực + câu hỏi nhập vai ('Nếu lạc vào ..., bạn chọn dừng ở bậc nào? Bình luận cho mình biết nhé.')."
+      ]
+    },
+    {
+      "id": "top_list_countdown",
+      "name": "Bảng Xếp Hạng Đếm Ngược Top N Nhân Vật / Cao Thủ / Ác Nhân Kim Dung (9–14 phút)",
+      "min_words": 2100,
+      "max_words": 3400,
+      "median_words": 2500,
+      "median_duration_sec": 640.0,
+      "structure": [
+        "Mở đầu 20 giây: Dẫn nhập sắc gọn + Nêu rõ 3 tiêu chí xếp hạng (VD: độ ác, độ lì và độ nguy hiểm khi lỡ đứng cạnh họ) + 'Bắt đầu thôi.'",
+        "Đếm ngược từ Hạng N lên Hạng 1 (~210–250 từ/hạng): Xuất thân & biệt hiệu -> Hành trạng/chiêu thức rùng rợn hoặc bá đạo nhất (kèm 1 câu ví von hài tỉnh bơ) -> Cái kết nhân quả trớ trêu.",
+        "Kết bài tổng kết quy luật con người ('Nhìn lại cả danh sách, mình thấy một quy luật...') + 'Còn bạn, bạn thấy ai mới xứng đáng đứng hạng nhất? Bình luận cho mình biết nhé.'"
+      ]
+    },
+    {
+      "id": "focused_arc_or_top3_special",
+      "name": "Hồ Sơ Chuyên Đề Ngắn / Top 3 Tinh Tuyển / Hồi Truyện Độc Lập (1.5–8 phút · Calibration & Mini-Episode)",
+      "min_words": 340,
+      "max_words": 2000,
+      "median_words": 520,
+      "median_duration_sec": 130.0,
+      "structure": [
+        "Mở đầu 15–25s: Nêu nghịch lý hoặc tiêu chí xếp hạng/biến cố sắc lẹm + 'Bắt đầu thôi.' hoặc 'Rồi, vào chuyện luôn.'",
+        "Thân bài 3–5 chặng đồng đều (mỗi nhân vật/chặng có tên chuẩn Hán-Việt, binh khí đặc trưng, chi tiết nguyên tác đắt giá và 1 câu bình tỉnh bơ đời thường).",
+        "Kết bài: Đúc kết quy luật nhân sinh + 1 câu hỏi tranh luận mở '... Bình luận cho mình biết nhé.' + dư âm riêng của người kể ('Riêng mình thì...' / 'Còn mình thì...')."
+      ]
+    }
+  ],
+  "case_sensitive_uppercase_pronunciation_map": {
+    "AI": "A I",
+    "TVB": "Ti Vi Bi",
+    "CCTV": "Xi Xi Ti Vi",
+    "PK": "Pê Ca",
+    "KO": "Ca Ô",
+    "VIP": "Víp",
+    "TOP": "Tóp"
+  }
+}

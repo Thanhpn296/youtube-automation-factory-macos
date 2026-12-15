@@ -1,0 +1,42 @@
+{
+  "topic": "Vì sao Redis chỉ chạy 1 luồng mà vẫn là thứ nhanh nhất hệ thống?",
+  "voice": "vi-VN-NamMinhNeural",
+  "rate": "+6%",
+  "pause_sentence": 0.28,
+  "pause_section": 0.65,
+  "sections": [
+    {"id": "hook", "title": "Nghịch lý một luồng", "sentences": [
+      "Nếu bạn từng mở sơ đồ kiến trúc của gần như bất kỳ hệ thống web lớn nào, bạn sẽ thấy một ô nhỏ màu đỏ quen thuộc nằm giữa ứng dụng và cơ sở dữ liệu.",
+      "Đó là Redis, tầng bộ nhớ đệm đứng chắn trước hàng triệu lượt truy cập.",
+      "Nhưng có một sự thật nghe rất ngược đời.",
+      "Phần lõi xử lý lệnh của Redis chỉ chạy trên đúng một luồng duy nhất.",
+      "Trong thời đại máy chủ có hàng chục, thậm chí hàng trăm nhân xử lý, một phần mềm chỉ dùng một nhân lại trở thành một trong những thứ nhanh nhất của cả hệ thống."
+    ]},
+    {"id": "lock", "title": "Cái giá của đa luồng", "sentences": [
+      "Để hiểu nghịch lý này, hãy nhìn vào cách làm quen thuộc của các hệ thống đa luồng.",
+      "Khi nhiều luồng cùng muốn sửa một mẩu dữ liệu, chúng phải xếp hàng xin một chiếc khóa.",
+      "Luồng nào giữ khóa thì được làm, các luồng còn lại đứng chờ.",
+      "Càng nhiều luồng, hàng chờ trước chiếc khóa càng dài, và bộ xử lý còn tốn thêm công sức chuyển qua chuyển lại giữa các luồng."
+    ]},
+    {"id": "redis", "title": "Một người làm, không bao giờ chờ", "sentences": [
+      "Redis chọn một hướng đi hoàn toàn khác.",
+      "Thay vì để nhiều người tranh nhau một chiếc khóa, Redis chỉ có đúng một người làm, nhưng người này gần như không bao giờ phải chờ.",
+      "Bí mật thứ nhất là toàn bộ dữ liệu nằm sẵn trong RAM.",
+      {"text": "Một lần đọc bộ nhớ chỉ mất khoảng 100 nano giây, trong khi một lần đọc ngẫu nhiên trên ổ SSD tốn cỡ 150 micro giây, chậm hơn khoảng một nghìn lần.", "say": "Một lần đọc bộ nhớ chỉ mất khoảng một trăm nano giây, trong khi một lần đọc ngẫu nhiên trên ổ SSD tốn cỡ một trăm năm mươi micro giây, chậm hơn khoảng một nghìn lần."},
+      "Bí mật thứ hai là cơ chế ghép kênh vào ra, tiếng Anh gọi là I/O multiplexing.",
+      "Hệ điều hành theo dõi hàng nghìn kết nối cùng lúc, và chỉ báo cho Redis những kết nối đã có dữ liệu sẵn sàng.",
+      "Nhờ vậy, luồng duy nhất ấy không bao giờ ngồi chờ mạng, mà liên tục xử lý từng lệnh một, mỗi lệnh chỉ mất vài micro giây.",
+      "Và vì chỉ có một người làm, không cần chiếc khóa nào, không có tranh chấp dữ liệu, mỗi lệnh tự động trở thành một thao tác trọn vẹn không thể bị chen ngang.",
+      "Theo tài liệu chính thức của Redis, khi gom lệnh theo lô, một máy Linux bình thường có thể phục vụ tới một triệu yêu cầu mỗi giây."
+    ]},
+    {"id": "limit", "title": "Cái giá của một luồng", "sentences": [
+      "Dĩ nhiên, một luồng cũng có cái giá của nó.",
+      "Chỉ cần một lệnh nặng, như quét toàn bộ hàng triệu khóa, cả hàng đợi phía sau sẽ phải đứng chờ.",
+      "Và khi mạng lên tới hàng chục gigabit, việc đọc ghi qua socket bắt đầu nghẽn, nên từ phiên bản sáu, Redis giao phần vào ra cho các luồng phụ, nhưng vẫn giữ đúng một luồng để thực thi lệnh."
+    ]},
+    {"id": "close", "title": "Kết", "sentences": [
+      "Câu chuyện của Redis nhắc chúng ta rằng tốc độ không đến từ việc thêm thật nhiều nhân lực,",
+      "mà đến từ việc loại bỏ mọi lý do khiến công việc phải chờ đợi."
+    ]}
+  ]
+}

@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <link rel="stylesheet" href="runtime/style.css">
+</head>
+<body>
+  <div id="stage">
+    <div class="dot-grid" id="dot-grid"></div>
+
+    <!-- 4 Signature Living Corner Pastel Circles -->
+    <div class="corner-dot tl" id="corner-tl"></div>
+    <div class="corner-dot tr" id="corner-tr"></div>
+    <div class="corner-dot bl" id="corner-bl"></div>
+    <div class="corner-dot br" id="corner-br"></div>
+
+    <!-- Top Brand & Step Header -->
+    <div class="vutu-header" id="vutu-header">
+      <div class="brand-cluster">
+        <div class="brand-pill">
+          <span class="brand-logo-blocks">
+            <span style="background:#F7DF4B;"></span>
+            <span style="background:#5263F3;"></span>
+            <span style="background:#EB6A50;"></span>
+            <span style="background:#98E4CC;"></span>
+          </span>
+          <span id="brand-name-text">MISHA AI</span>
+        </div>
+        <div class="brand-ai-tag" id="brand-ai-tag">AI</div>
+      </div>
+      <div class="step-counter-pill" id="step-counter-pill" style="display:none;"></div>
+    </div>
+
+    <!-- Upper Editorial Viewfinder (Signature Red L-Bracket Kinetic Headline Zone — Zero Bottom Clutter!) -->
+    <div id="top-viewfinder" class="top-viewfinder-wrap" style="display:none;">
+      <span class="vf-corner tl"></span>
+      <span class="vf-corner tr"></span>
+      <span class="vf-corner bl"></span>
+      <span class="vf-corner br"></span>
+      <div id="top-viewfinder-text" class="vf-text"></div>
+    </div>
+
+    <!-- Dynamic Illustrated Scene Stage -->
+    <div id="scene-root"></div>
+
+    <!-- Optional Bottom Subtitle Layer (Off by default: hardsub=false) -->
+    <div id="caption-layer" class="viewfinder-caption-wrap" style="display:none;">
+      <span class="vf-corner tl"></span>
+      <span class="vf-corner tr"></span>
+      <span class="vf-corner bl"></span>
+      <span class="vf-corner br"></span>
+      <div id="caption-text" class="vf-text"></div>
+    </div>
+
+    <!-- Optional Scrolling Marquee Ticker -->
+    <div id="marquee-layer" class="vutu-marquee">
+      <div id="marquee-track" class="vutu-marquee-track"></div>
+    </div>
+
+    <!-- Slanted Pastel Diagonal Curtain Wipe -->
+    <div class="diagonal-wipe-layer">
+      <div id="diagonal-curtain" class="diagonal-curtain"></div>
+    </div>
+  </div>
+
+  <script src="episode_data.js"></script>
+  <script src="timing_data.js"></script>
+  <script src="clip_manifest.js"></script>
+  <script src="runtime/draw_kit.js"></script>
+  <script src="runtime/scenes.js"></script>
+  <script src="runtime/engine.js"></script>
+</body>
+</html>

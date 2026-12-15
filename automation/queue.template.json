@@ -1,0 +1,21 @@
+{
+  "channel": {
+    "name": "Misha Tóm Tắt",
+    "channel_id": "UCZgHFnQDNlFkGdPO_ZmKfow",
+    "studio_url": "https://studio.youtube.com/channel/UCZgHFnQDNlFkGdPO_ZmKfow"
+  },
+  "schedule": {
+    "timezone": "Asia/Ho_Chi_Minh",
+    "publish_times_local": [
+      "11:30",
+      "19:30"
+    ]
+  },
+  "defaults": {
+    "projects_root": "{{FACTORY_DIR}}/misha-tom-tat",
+    "ref_audio": "{{HOME}}/.gemini/config/skills/manga-recap/assets/voices/my_voice_profile.json",
+    "watermark": "Misha",
+    "watermark_logo": "{{FACTORY_DIR}}/misha-tom-tat/misha_branding/misha_tom_tat_logo.png"
+  },
+  "jobs": []
+}

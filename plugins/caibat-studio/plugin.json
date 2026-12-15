@@ -1,0 +1,12 @@
+{
+  "name": "caibat-studio",
+  "displayName": "Cái Bát 5.0 Studio",
+  "version": "6.2.0",
+  "description": "Bộ công cụ sản xuất nội dung chuẩn kênh YouTube Cái Bát (@cáibát5.0), chia làm 2 thư mục skill riêng biệt: caibat-scriptwriter (chỉ làm kịch bản nói thuần túy) và caibat-docu-studio (dựng video tài liệu 1080p30 trọn gói).",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Dùng caibat-scriptwriter viết kịch bản nói thuần túy 12 phút về Món Huế",
+    "Viết kịch bản nói bóc tách giá vốn và mô hình kiếm tiền ngành nha khoa kiểu Cái Bát",
+    "Dùng caibat-docu-studio dựng trọn gói video 1080p30 phong cách Cái Bát 5.0"
+  ]
+}

@@ -1,0 +1,1111 @@
+{
+  "version": "1.0.0",
+  "style_engine": "volamlanloc_modular_svg_lat_dat_v1",
+  "characters": {
+    "nhac_phi": {
+      "char_id": "nhac_phi",
+      "display_name": "Nhạc Phi",
+      "aliases": [
+        "Nhạc Bằng Cử",
+        "Nhạc nguyên soái"
+      ],
+      "work": "Nhạc Phi Truyện",
+      "faction": "Nam Tống · Nhạc Gia Quân",
+      "skin_hex": "#FCE6D4",
+      "hair_hex": "#221E1D",
+      "headgear": "song_general_helmet",
+      "headband_hex": "#E3A83B",
+      "beard_style": "handlebar_mustache",
+      "beard_hex": "#221E1D",
+      "torso_template": "lamellar_armor",
+      "primary_robe_hex": "#B8332A",
+      "secondary_trim_hex": "#C8CCD2",
+      "belt_hex": "#2C2420",
+      "signature_prop": "red_tassel_spear",
+      "lifecycle_variants": {
+        "young_civilian": {
+          "headgear": "topknot_headband",
+          "headband_hex": "#FFFFFF",
+          "beard_style": "none",
+          "torso_template": "hanfu_robe",
+          "primary_robe_hex": "#3E5F8A",
+          "signature_prop": "red_tassel_spear"
+        },
+        "general": {
+          "headgear": "song_general_helmet",
+          "beard_style": "handlebar_mustache",
+          "torso_template": "lamellar_armor",
+          "primary_robe_hex": "#B8332A",
+          "signature_prop": "red_tassel_spear"
+        },
+        "prisoner": {
+          "headgear": "disheveled_long_hair",
+          "beard_style": "handlebar_mustache",
+          "torso_template": "hanfu_robe",
+          "primary_robe_hex": "#8D8B88",
+          "signature_prop": "none"
+        }
+      }
+    },
+    "tan_coi": {
+      "char_id": "tan_coi",
+      "display_name": "Tần Cối",
+      "aliases": [
+        "Tể tướng Tần Cối"
+      ],
+      "work": "Nhạc Phi Truyện",
+      "faction": "Nam Tống · Phe Chủ Hòa",
+      "skin_hex": "#F7E2D0",
+      "hair_hex": "#221E1D",
+      "headgear": "song_official_osa_hat",
+      "headband_hex": "#232226",
+      "beard_style": "handlebar_mustache",
+      "beard_hex": "#221E1D",
+      "torso_template": "hanfu_robe",
+      "primary_robe_hex": "#3A5894",
+      "secondary_trim_hex": "#FFFFFF",
+      "belt_hex": "#23365C",
+      "signature_prop": "imperial_gold_token"
+    },
+    "tong_cao_tong": {
+      "char_id": "tong_cao_tong",
+      "display_name": "Tống Cao Tông",
+      "aliases": [
+        "Triệu Cấu",
+        "Khang Vương",
+        "vua Cao Tông"
+      ],
+      "work": "Nhạc Phi Truyện",
+      "faction": "Hoàng Đế Nam Tống",
+      "skin_hex": "#FCE7D6",
+      "hair_hex": "#221E1D",
+      "headgear": "imperial_mien_luu_crown",
+      "headband_hex": "#E5AF44",
+      "beard_style": "handlebar_mustache",
+      "beard_hex": "#221E1D",
+      "torso_template": "imperial_dragon_robe",
+      "primary_robe_hex": "#E3AE42",
+      "secondary_trim_hex": "#9E2A22",
+      "belt_hex": "#8C5A1B",
+      "signature_prop": "imperial_gold_token"
+    },
+    "kim_ngot_thuat": {
+      "char_id": "kim_ngot_thuat",
+      "display_name": "Kim Ngột Thuật",
+      "aliases": [
+        "Ngột Thuật",
+        "Ngột Truật",
+        "Tứ thái tử"
+      ],
+      "work": "Nhạc Phi Truyện",
+      "faction": "Nước Kim",
+      "skin_hex": "#F4D3BE",
+      "hair_hex": "#221E1D",
+      "headgear": "jurchen_fur_helmet",
+      "headband_hex": "#5E2D79",
+      "beard_style": "full_warrior_beard",
+      "beard_hex": "#B94429",
+      "torso_template": "lamellar_armor",
+      "primary_robe_hex": "#8B4126",
+      "secondary_trim_hex": "#9D8247",
+      "belt_hex": "#3B2316",
+      "signature_prop": "crescent_battle_axe"
+    },
+    "nguu_cao": {
+      "char_id": "nguu_cao",
+      "display_name": "Ngưu Cao",
+      "aliases": [],
+      "work": "Nhạc Phi Truyện",
+      "faction": "Nhạc Gia Quân",
+      "skin_hex": "#7A7069",
+      "hair_hex": "#221E1D",
+      "headgear": "topknot_headband",
+      "headband_hex": "#22201E",
+      "beard_style": "full_warrior_beard",
+      "beard_hex": "#221E1D",
+      "torso_template": "lamellar_armor",
+      "primary_robe_hex": "#3D4047",
+      "secondary_trim_hex": "#5A5E66",
+      "belt_hex": "#1E1F22",
+      "signature_prop": "twin_iron_maces",
+      "lifecycle_variants": {
+        "aged_white_hair": {
+          "hair_hex": "#EFECE6",
+          "beard_hex": "#EFECE6"
+        }
+      }
+    },
+    "luc_van_long": {
+      "char_id": "luc_van_long",
+      "display_name": "Lục Văn Long",
+      "aliases": [],
+      "work": "Nhạc Phi Truyện",
+      "faction": "Nhạc Gia Quân",
+      "skin_hex": "#FCE6D4",
+      "hair_hex": "#221E1D",
+      "headgear": "jurchen_fur_helmet",
+      "headband_hex": "#5E2D79",
+      "beard_style": "none",
+      "beard_hex": "#221E1D",
+      "torso_template": "lamellar_armor",
+      "primary_robe_hex": "#4E6896",
+      "secondary_trim_hex": "#D8DCE2",
+      "belt_hex": "#2B3A55",
+      "signature_prop": "twin_spears"
+    },
+    "vi_tieu_bao": {
+      "char_id": "vi_tieu_bao",
+      "display_name": "Vi Tiểu Bảo",
+      "aliases": [
+        "Tiểu Bảo",
+        "Tiểu Quế Tử",
+        "Lộc Đỉnh Công",
+        "Bạch Long Sứ"
+      ],
+      "work": "Lộc Đỉnh Ký",
+      "faction": "Triều Thanh · Thiên Địa Hội · Thần Long Giáo",
+      "skin_hex": "#FCE6D4",
+      "hair_hex": "#221E1D",
+      "headgear": "qing_tassel_cap",
+      "headband_hex": "#C9332B",
+      "beard_style": "none",
+      "beard_hex": "#221E1D",
+      "torso_template": "hanfu_robe",
+      "primary_robe_hex": "#3B5E9C",
+      "secondary_trim_hex": "#E5AF44",
+      "belt_hex": "#D99B26",
+      "signature_prop": "dagger_and_dice"
+    },
+    "khang_hy": {
+      "char_id": "khang_hy",
+      "display_name": "Khang Hy",
+      "aliases": [
+        "Khang Hi",
+        "Tiểu Huyền Tử"
+      ],
+      "work": "Lộc Đỉnh Ký",
+      "faction": "Hoàng Đế Nhà Thanh",
+      "skin_hex": "#FCE7D6",
+      "hair_hex": "#221E1D",
+      "headgear": "qing_tassel_cap",
+      "headband_hex": "#E5AF44",
+      "beard_style": "none",
+      "beard_hex": "#221E1D",
+      "torso_template": "imperial_dragon_robe",
+      "primary_robe_hex": "#E4B144",
+      "secondary_trim_hex": "#2B4C7E",
+      "belt_hex": "#9E2A22",
+      "signature_prop": "imperial_gold_token"
+    },
+    "ngao_bai": {
+      "char_id": "ngao_bai",
+      "display_name": "Ngao Bái",
+      "aliases": [],
+      "work": "Lộc Đỉnh Ký",
+      "faction": "Đại Thần Phụ Chính Mãn Châu",
+      "skin_hex": "#F0CBB4",
+      "hair_hex": "#221E1D",
+      "headgear": "jurchen_fur_helmet",
+      "headband_hex": "#8F2822",
+      "beard_style": "full_warrior_beard",
+      "beard_hex": "#221E1D",
+      "torso_template": "lamellar_armor",
+      "primary_robe_hex": "#6E3528",
+      "secondary_trim_hex": "#C99A42",
+      "belt_hex": "#2A1E1A",
+      "signature_prop": "broad_saber_dao"
+    },
+    "tran_can_nam": {
+      "char_id": "tran_can_nam",
+      "display_name": "Trần Cận Nam",
+      "aliases": [
+        "Tổng đà chủ"
+      ],
+      "work": "Lộc Đỉnh Ký",
+      "faction": "Thiên Địa Hội",
+      "skin_hex": "#FCE6D4",
+      "hair_hex": "#221E1D",
+      "headgear": "scholar_square_hat",
+      "headband_hex": "#2C3E50",
+      "beard_style": "long_scholar_goatee",
+      "beard_hex": "#221E1D",
+      "torso_template": "hanfu_robe",
+      "primary_robe_hex": "#EAE6DF",
+      "secondary_trim_hex": "#3B5E8C",
+      "belt_hex": "#2C476E",
+      "signature_prop": "jian_sword"
+    },
+    "kieu_phong": {
+      "char_id": "kieu_phong",
+      "display_name": "Kiều Phong",
+      "aliases": [
+        "Tiêu Phong",
+        "Bắc Kiều Phong"
+      ],
+      "work": "Thiên Long Bát Bộ",
+      "faction": "Cái Bang · Nước Liêu",
+      "skin_hex": "#F2CEB4",
+      "hair_hex": "#221E1D",
+      "headgear": "topknot_headband",
+      "headband_hex": "#2B2623",
+      "beard_style": "full_warrior_beard",
+      "beard_hex": "#221E1D",
+      "torso_template": "beggar_patched_robe",
+      "primary_robe_hex": "#8B7762",
+      "secondary_trim_hex": "#5E4F40",
+      "belt_hex": "#3B3128",
+      "signature_prop": "green_bamboo_staff"
+    },
+    "doan_du": {
+      "char_id": "doan_du",
+      "display_name": "Đoàn Dự",
+      "aliases": [],
+      "work": "Thiên Long Bát Bộ",
+      "faction": "Vương Quốc Đại Lý",
+      "skin_hex": "#FCE8D8",
+      "hair_hex": "#221E1D",
+      "headgear": "topknot_headband",
+      "headband_hex": "#D9A84E",
+      "beard_style": "none",
+      "beard_hex": "#221E1D",
+      "torso_template": "hanfu_robe",
+      "primary_robe_hex": "#F4F1EA",
+      "secondary_trim_hex": "#5C85B5",
+      "belt_hex": "#D9A84E",
+      "signature_prop": "folding_fan"
+    },
+    "hu_truc": {
+      "char_id": "hu_truc",
+      "display_name": "Hư Trúc",
+      "aliases": [],
+      "work": "Thiên Long Bát Bộ",
+      "faction": "Thiếu Lâm · Tiêu Dao Phái",
+      "skin_hex": "#F7DFC8",
+      "hair_hex": "#221E1D",
+      "headgear": "bald_monk_dots",
+      "headband_hex": "#D4A373",
+      "beard_style": "none",
+      "beard_hex": "#221E1D",
+      "torso_template": "monk_kasaya",
+      "primary_robe_hex": "#C88A4B",
+      "secondary_trim_hex": "#9E3628",
+      "belt_hex": "#6E4726",
+      "signature_prop": "none"
+    },
+    "mo_dung_phuc": {
+      "char_id": "mo_dung_phuc",
+      "display_name": "Mộ Dung Phục",
+      "aliases": [
+        "Nam Mộ Dung"
+      ],
+      "work": "Thiên Long Bát Bộ",
+      "faction": "Cô Tô Mộ Dung",
+      "skin_hex": "#FCE6D4",
+      "hair_hex": "#221E1D",
+      "headgear": "topknot_headband",
+      "headband_hex": "#7D4E96",
+      "beard_style": "none",
+      "beard_hex": "#221E1D",
+      "torso_template": "hanfu_robe",
+      "primary_robe_hex": "#6A4C82",
+      "secondary_trim_hex": "#E3C567",
+      "belt_hex": "#3F2B52",
+      "signature_prop": "jian_sword"
+    },
+    "doan_dien_khanh": {
+      "char_id": "doan_dien_khanh",
+      "display_name": "Đoàn Diên Khánh",
+      "aliases": [
+        "Ác Quán Mãn Doanh"
+      ],
+      "work": "Thiên Long Bát Bộ",
+      "faction": "Tứ Đại Ác Nhân",
+      "skin_hex": "#EED4C0",
+      "hair_hex": "#221E1D",
+      "headgear": "disheveled_long_hair",
+      "headband_hex": "#221E1D",
+      "beard_style": "none",
+      "beard_hex": "#221E1D",
+      "torso_template": "hanfu_robe",
+      "primary_robe_hex": "#6D6259",
+      "secondary_trim_hex": "#FFFFFF",
+      "belt_hex": "#453E38",
+      "signature_prop": "iron_crutch"
+    },
+    "dinh_xuan_thu": {
+      "char_id": "dinh_xuan_thu",
+      "display_name": "Đinh Xuân Thu",
+      "aliases": [
+        "Tinh Tú Lão Quái"
+      ],
+      "work": "Thiên Long Bát Bộ",
+      "faction": "Phái Tinh Tú",
+      "skin_hex": "#FCE6D4",
+      "hair_hex": "#9E9B95",
+      "headgear": "topknot_headband",
+      "headband_hex": "#D4A84F",
+      "beard_style": "long_scholar_goatee",
+      "beard_hex": "#EFECE6",
+      "torso_template": "hanfu_robe",
+      "primary_robe_hex": "#C99A3B",
+      "secondary_trim_hex": "#7D5B1E",
+      "belt_hex": "#7D5B1E",
+      "signature_prop": "folding_fan"
+    },
+    "khang_man": {
+      "char_id": "khang_man",
+      "display_name": "Khang Mẫn",
+      "aliases": [
+        "Mã phu nhân"
+      ],
+      "work": "Thiên Long Bát Bộ",
+      "faction": "Cái Bang",
+      "skin_hex": "#FCE8DA",
+      "hair_hex": "#221E1D",
+      "headgear": "female_flower_bun",
+      "headband_hex": "#E07A9A",
+      "beard_style": "none",
+      "beard_hex": "#221E1D",
+      "torso_template": "hanfu_robe",
+      "primary_robe_hex": "#B55D7A",
+      "secondary_trim_hex": "#FCEBF0",
+      "belt_hex": "#7D354D",
+      "signature_prop": "folding_fan"
+    },
+    "quach_tinh": {
+      "char_id": "quach_tinh",
+      "display_name": "Quách Tĩnh",
+      "aliases": [
+        "Quách đại hiệp",
+        "Bắc Hiệp"
+      ],
+      "work": "Anh Hùng Xạ Điêu",
+      "faction": "Thành Tương Dương",
+      "skin_hex": "#F1CEB3",
+      "hair_hex": "#221E1D",
+      "headgear": "topknot_headband",
+      "headband_hex": "#5C432D",
+      "beard_style": "none",
+      "beard_hex": "#221E1D",
+      "torso_template": "hanfu_robe",
+      "primary_robe_hex": "#6E5239",
+      "secondary_trim_hex": "#E6D8C5",
+      "belt_hex": "#3E2D1E",
+      "signature_prop": "bow_and_arrow",
+      "lifecycle_variants": {
+        "middle_aged": {
+          "beard_style": "handlebar_mustache"
+        }
+      }
+    },
+    "hoang_dung": {
+      "char_id": "hoang_dung",
+      "display_name": "Hoàng Dung",
+      "aliases": [
+        "Dung nhi",
+        "Hoàng bang chủ"
+      ],
+      "work": "Anh Hùng Xạ Điêu",
+      "faction": "Đào Hoa Đảo · Cái Bang",
+      "skin_hex": "#FCE8DA",
+      "hair_hex": "#221E1D",
+      "headgear": "female_flower_bun",
+      "headband_hex": "#F29BB0",
+      "beard_style": "none",
+      "beard_hex": "#221E1D",
+      "torso_template": "hanfu_robe",
+      "primary_robe_hex": "#7CC4A4",
+      "secondary_trim_hex": "#FFFFFF",
+      "belt_hex": "#E8B84B",
+      "signature_prop": "green_bamboo_staff"
+    },
+    "duong_khang": {
+      "char_id": "duong_khang",
+      "display_name": "Dương Khang",
+      "aliases": [
+        "Hoàn Nhan Khang",
+        "Tiểu Vương gia"
+      ],
+      "work": "Anh Hùng Xạ Điêu",
+      "faction": "Vương Phủ Nước Kim",
+      "skin_hex": "#FCE6D4",
+      "hair_hex": "#221E1D",
+      "headgear": "topknot_headband",
+      "headband_hex": "#7CC49E",
+      "beard_style": "none",
+      "beard_hex": "#221E1D",
+      "torso_template": "hanfu_robe",
+      "primary_robe_hex": "#F7F4EC",
+      "secondary_trim_hex": "#D49B3B",
+      "belt_hex": "#A87424",
+      "signature_prop": "red_tassel_spear"
+    },
+    "au_duong_phong": {
+      "char_id": "au_duong_phong",
+      "display_name": "Âu Dương Phong",
+      "aliases": [
+        "Tây Độc"
+      ],
+      "work": "Anh Hùng Xạ Điêu",
+      "faction": "Núi Bạch Đà",
+      "skin_hex": "#F2D9C7",
+      "hair_hex": "#A8A49E",
+      "headgear": "disheveled_long_hair",
+      "headband_hex": "#5E4B3B",
+      "beard_style": "long_scholar_goatee",
+      "beard_hex": "#EFECE6",
+      "torso_template": "hanfu_robe",
+      "primary_robe_hex": "#7A583B",
+      "secondary_trim_hex": "#D8CFC4",
+      "belt_hex": "#4A3422",
+      "signature_prop": "twin_snake_staff"
+    },
+    "hong_that_cong": {
+      "char_id": "hong_that_cong",
+      "display_name": "Hồng Thất Công",
+      "aliases": [
+        "Bắc Cái",
+        "Cửu Chỉ Thần Cái"
+      ],
+      "work": "Anh Hùng Xạ Điêu",
+      "faction": "Bang Chủ Cái Bang",
+      "skin_hex": "#F3D3BC",
+      "hair_hex": "#8D8983",
+      "headgear": "beggar_ragged_hair",
+      "headband_hex": "#6E5A47",
+      "beard_style": "full_warrior_beard",
+      "beard_hex": "#D8D4CE",
+      "torso_template": "beggar_patched_robe",
+      "primary_robe_hex": "#7D6B58",
+      "secondary_trim_hex": "#A89682",
+      "belt_hex": "#4A3F34",
+      "signature_prop": "green_bamboo_staff"
+    },
+    "hoang_duoc_su": {
+      "char_id": "hoang_duoc_su",
+      "display_name": "Hoàng Dược Sư",
+      "aliases": [
+        "Đông Tà"
+      ],
+      "work": "Anh Hùng Xạ Điêu",
+      "faction": "Đào Hoa Đảo",
+      "skin_hex": "#FCE6D4",
+      "hair_hex": "#4A4845",
+      "headgear": "topknot_headband",
+      "headband_hex": "#3D7A68",
+      "beard_style": "long_scholar_goatee",
+      "beard_hex": "#4A4845",
+      "torso_template": "hanfu_robe",
+      "primary_robe_hex": "#3F7D6B",
+      "secondary_trim_hex": "#E2ECE8",
+      "belt_hex": "#254D41",
+      "signature_prop": "bamboo_flute"
+    },
+    "duong_qua": {
+      "char_id": "duong_qua",
+      "display_name": "Dương Quá",
+      "aliases": [
+        "Thần Điêu Đại Hiệp",
+        "Quá nhi"
+      ],
+      "work": "Thần Điêu Đại Hiệp",
+      "faction": "Phái Cổ Mộ",
+      "skin_hex": "#FCE6D4",
+      "hair_hex": "#221E1D",
+      "headgear": "disheveled_long_hair",
+      "headband_hex": "#4A4A4F",
+      "beard_style": "none",
+      "beard_hex": "#221E1D",
+      "torso_template": "hanfu_robe",
+      "primary_robe_hex": "#4A525D",
+      "secondary_trim_hex": "#9EA6B2",
+      "belt_hex": "#2C3138",
+      "signature_prop": "heavy_iron_sword"
+    },
+    "tieu_long_nu": {
+      "char_id": "tieu_long_nu",
+      "display_name": "Tiểu Long Nữ",
+      "aliases": [
+        "Long cô nương",
+        "Cô cô"
+      ],
+      "work": "Thần Điêu Đại Hiệp",
+      "faction": "Phái Cổ Mộ",
+      "skin_hex": "#FFF0E6",
+      "hair_hex": "#221E1D",
+      "headgear": "female_white_ribbon_hair",
+      "headband_hex": "#FFFFFF",
+      "beard_style": "none",
+      "beard_hex": "#221E1D",
+      "torso_template": "hanfu_robe",
+      "primary_robe_hex": "#F8F8FA",
+      "secondary_trim_hex": "#DCE4EC",
+      "belt_hex": "#E6ECF2",
+      "signature_prop": "jian_sword"
+    },
+    "ly_mac_sau": {
+      "char_id": "ly_mac_sau",
+      "display_name": "Lý Mạc Sầu",
+      "aliases": [
+        "Xích Luyện Tiên Tử"
+      ],
+      "work": "Thần Điêu Hiệp Lữ",
+      "faction": "Phái Cổ Mộ",
+      "skin_hex": "#FCE6D4",
+      "hair_hex": "#221E1D",
+      "headgear": "taoist_hairpin_bun",
+      "headband_hex": "#D9A84E",
+      "beard_style": "none",
+      "beard_hex": "#221E1D",
+      "torso_template": "hanfu_robe",
+      "primary_robe_hex": "#DDA03B",
+      "secondary_trim_hex": "#F6E8C8",
+      "belt_hex": "#B87A24",
+      "signature_prop": "white_fly_whisk"
+    },
+    "cong_ton_chi": {
+      "char_id": "cong_ton_chi",
+      "display_name": "Công Tôn Chỉ",
+      "aliases": [
+        "Cốc chủ Tuyệt Tình Cốc"
+      ],
+      "work": "Thần Điêu Hiệp Lữ",
+      "faction": "Tuyệt Tình Cốc",
+      "skin_hex": "#FCE6D4",
+      "hair_hex": "#221E1D",
+      "headgear": "scholar_square_hat",
+      "headband_hex": "#2D4A3E",
+      "beard_style": "long_scholar_goatee",
+      "beard_hex": "#221E1D",
+      "torso_template": "hanfu_robe",
+      "primary_robe_hex": "#2F5E4E",
+      "secondary_trim_hex": "#D9B85C",
+      "belt_hex": "#1D3B31",
+      "signature_prop": "broad_saber_dao"
+    },
+    "truong_vo_ky": {
+      "char_id": "truong_vo_ky",
+      "display_name": "Trương Vô Kỵ",
+      "aliases": [
+        "Giáo chủ Minh Giáo"
+      ],
+      "work": "Ỷ Thiên Đồ Long Ký",
+      "faction": "Minh Giáo · Võ Đang",
+      "skin_hex": "#FCE6D4",
+      "hair_hex": "#221E1D",
+      "headgear": "topknot_headband",
+      "headband_hex": "#9E2A22",
+      "beard_style": "none",
+      "beard_hex": "#221E1D",
+      "torso_template": "hanfu_robe",
+      "primary_robe_hex": "#3B5978",
+      "secondary_trim_hex": "#F0ECE4",
+      "belt_hex": "#9E2A22",
+      "signature_prop": "broad_saber_dao"
+    },
+    "trieu_man": {
+      "char_id": "trieu_man",
+      "display_name": "Triệu Mẫn",
+      "aliases": [
+        "Quận chúa Minh Nguyệt"
+      ],
+      "work": "Ỷ Thiên Đồ Long Ký",
+      "faction": "Triều Nguyên",
+      "skin_hex": "#FCE8DA",
+      "hair_hex": "#221E1D",
+      "headgear": "female_flower_bun",
+      "headband_hex": "#E3A83B",
+      "beard_style": "none",
+      "beard_hex": "#221E1D",
+      "torso_template": "hanfu_robe",
+      "primary_robe_hex": "#D9534F",
+      "secondary_trim_hex": "#F7E29C",
+      "belt_hex": "#A8322E",
+      "signature_prop": "folding_fan"
+    },
+    "chu_chi_nhuoc": {
+      "char_id": "chu_chi_nhuoc",
+      "display_name": "Chu Chỉ Nhược",
+      "aliases": [
+        "Chưởng môn Nga Mi"
+      ],
+      "work": "Ỷ Thiên Đồ Long Ký",
+      "faction": "Phái Nga Mi",
+      "skin_hex": "#FFF0E6",
+      "hair_hex": "#221E1D",
+      "headgear": "female_flower_bun",
+      "headband_hex": "#B589D6",
+      "beard_style": "none",
+      "beard_hex": "#221E1D",
+      "torso_template": "hanfu_robe",
+      "primary_robe_hex": "#C5A8DE",
+      "secondary_trim_hex": "#FFFFFF",
+      "belt_hex": "#7D5BA6",
+      "signature_prop": "jian_sword"
+    },
+    "lenh_ho_xung": {
+      "char_id": "lenh_ho_xung",
+      "display_name": "Lệnh Hồ Xung",
+      "aliases": [
+        "Đại sư huynh"
+      ],
+      "work": "Tiếu Ngạo Giang Hồ",
+      "faction": "Phái Hoa Sơn · Phái Hằng Sơn",
+      "skin_hex": "#FCE6D4",
+      "hair_hex": "#221E1D",
+      "headgear": "topknot_headband",
+      "headband_hex": "#3E6B9C",
+      "beard_style": "none",
+      "beard_hex": "#221E1D",
+      "torso_template": "hanfu_robe",
+      "primary_robe_hex": "#527AA6",
+      "secondary_trim_hex": "#FFFFFF",
+      "belt_hex": "#2D4766",
+      "signature_prop": "jian_sword_and_gourd"
+    },
+    "nhac_bat_quan": {
+      "char_id": "nhac_bat_quan",
+      "display_name": "Nhạc Bất Quần",
+      "aliases": [
+        "Quân Tử Kiếm",
+        "Ngụy quân tử"
+      ],
+      "work": "Tiếu Ngạo Giang Hồ",
+      "faction": "Chưởng Môn Phái Hoa Sơn",
+      "skin_hex": "#FCE6D4",
+      "hair_hex": "#221E1D",
+      "headgear": "scholar_square_hat",
+      "headband_hex": "#282A2E",
+      "beard_style": "long_scholar_goatee",
+      "beard_hex": "#221E1D",
+      "torso_template": "hanfu_robe",
+      "primary_robe_hex": "#6C95B5",
+      "secondary_trim_hex": "#EBF2F7",
+      "belt_hex": "#3E5D78",
+      "signature_prop": "jian_sword",
+      "lifecycle_variants": {
+        "tich_ta_kiem_phap": {
+          "beard_style": "none",
+          "primary_robe_hex": "#9E3B56"
+        }
+      }
+    },
+    "dong_phuong_bat_bai": {
+      "char_id": "dong_phuong_bat_bai",
+      "display_name": "Đông Phương Bất Bại",
+      "aliases": [
+        "Giáo chủ Nhật Nguyệt"
+      ],
+      "work": "Tiếu Ngạo Giang Hồ",
+      "faction": "Nhật Nguyệt Thần Giáo",
+      "skin_hex": "#FFF0E6",
+      "hair_hex": "#221E1D",
+      "headgear": "taoist_hairpin_bun",
+      "headband_hex": "#C92A2A",
+      "beard_style": "none",
+      "beard_hex": "#221E1D",
+      "torso_template": "hanfu_robe",
+      "primary_robe_hex": "#C93338",
+      "secondary_trim_hex": "#F2C94C",
+      "belt_hex": "#7D191D",
+      "signature_prop": "embroidery_needle"
+    },
+    "nham_nga_hanh": {
+      "char_id": "nham_nga_hanh",
+      "display_name": "Nhậm Ngã Hành",
+      "aliases": [],
+      "work": "Tiếu Ngạo Giang Hồ",
+      "faction": "Nhật Nguyệt Thần Giáo",
+      "skin_hex": "#F0D4C0",
+      "hair_hex": "#221E1D",
+      "headgear": "disheveled_long_hair",
+      "headband_hex": "#221E1D",
+      "beard_style": "full_warrior_beard",
+      "beard_hex": "#221E1D",
+      "torso_template": "hanfu_robe",
+      "primary_robe_hex": "#33363D",
+      "secondary_trim_hex": "#9E2A22",
+      "belt_hex": "#7D1E18",
+      "signature_prop": "broad_saber_dao"
+    },
+    "nham_doanh_doanh": {
+      "char_id": "nham_doanh_doanh",
+      "display_name": "Nhậm Doanh Doanh",
+      "aliases": [
+        "Thánh cô"
+      ],
+      "work": "Tiếu Ngạo Giang Hồ",
+      "faction": "Nhật Nguyệt Thần Giáo",
+      "skin_hex": "#FCE8DA",
+      "hair_hex": "#221E1D",
+      "headgear": "female_flower_bun",
+      "headband_hex": "#74B892",
+      "beard_style": "none",
+      "beard_hex": "#221E1D",
+      "torso_template": "hanfu_robe",
+      "primary_robe_hex": "#5E9E7E",
+      "secondary_trim_hex": "#F2F7F4",
+      "belt_hex": "#38664F",
+      "signature_prop": "guqin_zither"
+    },
+    "ta_lanh_thien": {
+      "char_id": "ta_lanh_thien",
+      "display_name": "Tả Lãnh Thiền",
+      "aliases": [
+        "Minh chủ Ngũ Nhạc"
+      ],
+      "work": "Tiếu Ngạo Giang Hồ",
+      "faction": "Phái Tung Sơn",
+      "skin_hex": "#F4D6C0",
+      "hair_hex": "#221E1D",
+      "headgear": "topknot_headband",
+      "headband_hex": "#C99A3B",
+      "beard_style": "full_warrior_beard",
+      "beard_hex": "#221E1D",
+      "torso_template": "hanfu_robe",
+      "primary_robe_hex": "#4B445E",
+      "secondary_trim_hex": "#D4AF37",
+      "belt_hex": "#2B2638",
+      "signature_prop": "jian_sword"
+    },
+    "lam_binh_chi": {
+      "char_id": "lam_binh_chi",
+      "display_name": "Lâm Bình Chi",
+      "aliases": [],
+      "work": "Tiếu Ngạo Giang Hồ",
+      "faction": "Phúc Uy Tiêu Cục · Hoa Sơn",
+      "skin_hex": "#FCE8D8",
+      "hair_hex": "#221E1D",
+      "headgear": "topknot_headband",
+      "headband_hex": "#8E4B76",
+      "beard_style": "none",
+      "beard_hex": "#221E1D",
+      "torso_template": "hanfu_robe",
+      "primary_robe_hex": "#7D4669",
+      "secondary_trim_hex": "#F5EAF0",
+      "belt_hex": "#4D2840",
+      "signature_prop": "jian_sword"
+    },
+    "lam_xung": {
+      "char_id": "lam_xung",
+      "display_name": "Lâm Xung",
+      "aliases": [
+        "Báo Tử Đầu"
+      ],
+      "work": "Thủy Hử",
+      "faction": "Lương Sơn Bạc",
+      "skin_hex": "#F5D7C2",
+      "hair_hex": "#221E1D",
+      "headgear": "conical_straw_hat",
+      "headband_hex": "#B8332A",
+      "beard_style": "full_warrior_beard",
+      "beard_hex": "#221E1D",
+      "torso_template": "hanfu_robe",
+      "primary_robe_hex": "#3B4D6B",
+      "secondary_trim_hex": "#E6EEF8",
+      "belt_hex": "#8F2A24",
+      "signature_prop": "red_tassel_spear"
+    },
+    "lu_bo": {
+      "char_id": "lu_bo",
+      "display_name": "Lữ Bố",
+      "aliases": [
+        "Lã Bố",
+        "Phụng Tiên",
+        "Ôn hầu"
+      ],
+      "work": "Tam Quốc Diễn Nghĩa",
+      "faction": "Chiến Thần Vô Địch",
+      "skin_hex": "#FCE6D4",
+      "hair_hex": "#221E1D",
+      "headgear": "pheasant_war_crown",
+      "headband_hex": "#E5AF44",
+      "beard_style": "none",
+      "beard_hex": "#221E1D",
+      "torso_template": "lamellar_armor",
+      "primary_robe_hex": "#A82822",
+      "secondary_trim_hex": "#D9AF4E",
+      "belt_hex": "#38221A",
+      "signature_prop": "phuong_thien_hoa_kich",
+      "lifecycle_variants": {
+        "bound_prisoner": {
+          "headgear": "disheveled_long_hair",
+          "torso_template": "hanfu_robe",
+          "primary_robe_hex": "#7D7670",
+          "secondary_trim_hex": "#C8C2BA",
+          "signature_prop": "none"
+        }
+      }
+    },
+    "dong_trac": {
+      "char_id": "dong_trac",
+      "display_name": "Đổng Trác",
+      "aliases": [
+        "Đổng Thái sư"
+      ],
+      "work": "Tam Quốc Diễn Nghĩa",
+      "faction": "Thái Sư Nhà Hán",
+      "skin_hex": "#F0C8B2",
+      "hair_hex": "#221E1D",
+      "headgear": "imperial_mien_luu_crown",
+      "headband_hex": "#D4A037",
+      "beard_style": "full_warrior_beard",
+      "beard_hex": "#221E1D",
+      "torso_template": "lamellar_armor",
+      "primary_robe_hex": "#4B2E4E",
+      "secondary_trim_hex": "#9E7B3B",
+      "belt_hex": "#241726",
+      "signature_prop": "broad_saber_dao"
+    },
+    "dinh_nguyen": {
+      "char_id": "dinh_nguyen",
+      "display_name": "Đinh Nguyên",
+      "aliases": [
+        "Thứ sử Đinh Nguyên"
+      ],
+      "work": "Tam Quốc Diễn Nghĩa",
+      "faction": "Thứ Sử Tinh Châu",
+      "skin_hex": "#F7DDC8",
+      "hair_hex": "#5E5B57",
+      "headgear": "song_general_helmet",
+      "headband_hex": "#C99A3B",
+      "beard_style": "handlebar_mustache",
+      "beard_hex": "#5E5B57",
+      "torso_template": "lamellar_armor",
+      "primary_robe_hex": "#4A647D",
+      "secondary_trim_hex": "#C4CCD4",
+      "belt_hex": "#283745",
+      "signature_prop": "red_tassel_spear"
+    },
+    "vuong_doan": {
+      "char_id": "vuong_doan",
+      "display_name": "Vương Doãn",
+      "aliases": [
+        "Vương Tư đồ"
+      ],
+      "work": "Tam Quốc Diễn Nghĩa",
+      "faction": "Tư Đồ Nhà Hán",
+      "skin_hex": "#FCE6D4",
+      "hair_hex": "#9E9B95",
+      "headgear": "song_official_osa_hat",
+      "headband_hex": "#232226",
+      "beard_style": "long_scholar_goatee",
+      "beard_hex": "#EFECE6",
+      "torso_template": "hanfu_robe",
+      "primary_robe_hex": "#34527A",
+      "secondary_trim_hex": "#F0ECE4",
+      "belt_hex": "#1E314A",
+      "signature_prop": "imperial_gold_token"
+    },
+    "dieu_thuyen": {
+      "char_id": "dieu_thuyen",
+      "display_name": "Điêu Thuyền",
+      "aliases": [],
+      "work": "Tam Quốc Diễn Nghĩa",
+      "faction": "Tứ Đại Mỹ Nhân",
+      "skin_hex": "#FFF0E6",
+      "hair_hex": "#221E1D",
+      "headgear": "female_flower_bun",
+      "headband_hex": "#F48FB1",
+      "beard_style": "none",
+      "beard_hex": "#221E1D",
+      "torso_template": "hanfu_robe",
+      "primary_robe_hex": "#E37B96",
+      "secondary_trim_hex": "#FFF5F8",
+      "belt_hex": "#B54865",
+      "signature_prop": "folding_fan"
+    },
+    "luu_bi": {
+      "char_id": "luu_bi",
+      "display_name": "Lưu Bị",
+      "aliases": [
+        "Lưu Huyền Đức",
+        "Huyền Đức"
+      ],
+      "work": "Tam Quốc Diễn Nghĩa",
+      "faction": "Thục Hán",
+      "skin_hex": "#FCE7D6",
+      "hair_hex": "#221E1D",
+      "headgear": "topknot_headband",
+      "headband_hex": "#D4A445",
+      "beard_style": "handlebar_mustache",
+      "beard_hex": "#221E1D",
+      "torso_template": "hanfu_robe",
+      "primary_robe_hex": "#3B6E5C",
+      "secondary_trim_hex": "#F2EDE2",
+      "belt_hex": "#9E3329",
+      "signature_prop": "twin_swords"
+    },
+    "quan_vu": {
+      "char_id": "quan_vu",
+      "display_name": "Quan Vũ",
+      "aliases": [
+        "Quan Vân Trường",
+        "Quan Công"
+      ],
+      "work": "Tam Quốc Diễn Nghĩa",
+      "faction": "Thục Hán · Ngũ Hổ Tướng",
+      "skin_hex": "#CA5346",
+      "hair_hex": "#221E1D",
+      "headgear": "topknot_headband",
+      "headband_hex": "#286E43",
+      "beard_style": "long_scholar_goatee",
+      "beard_hex": "#221E1D",
+      "torso_template": "hanfu_robe",
+      "primary_robe_hex": "#2E7A4B",
+      "secondary_trim_hex": "#E5AF44",
+      "belt_hex": "#1B4D2E",
+      "signature_prop": "thanh_long_dao"
+    },
+    "truong_phi": {
+      "char_id": "truong_phi",
+      "display_name": "Trương Phi",
+      "aliases": [
+        "Trương Dực Đức"
+      ],
+      "work": "Tam Quốc Diễn Nghĩa",
+      "faction": "Thục Hán · Ngũ Hổ Tướng",
+      "skin_hex": "#7D675E",
+      "hair_hex": "#221E1D",
+      "headgear": "beggar_ragged_hair",
+      "headband_hex": "#221E1D",
+      "beard_style": "full_warrior_beard",
+      "beard_hex": "#221E1D",
+      "torso_template": "lamellar_armor",
+      "primary_robe_hex": "#33363D",
+      "secondary_trim_hex": "#6E737D",
+      "belt_hex": "#8F2A24",
+      "signature_prop": "bat_xa_mau"
+    },
+    "tao_thao": {
+      "char_id": "tao_thao",
+      "display_name": "Tào Tháo",
+      "aliases": [
+        "Tào Mạnh Đức",
+        "Tào thừa tướng"
+      ],
+      "work": "Tam Quốc Diễn Nghĩa",
+      "faction": "Tào Ngụy",
+      "skin_hex": "#F8E0CE",
+      "hair_hex": "#221E1D",
+      "headgear": "song_official_osa_hat",
+      "headband_hex": "#B8332A",
+      "beard_style": "full_warrior_beard",
+      "beard_hex": "#221E1D",
+      "torso_template": "hanfu_robe",
+      "primary_robe_hex": "#283046",
+      "secondary_trim_hex": "#B8332A",
+      "belt_hex": "#D4A445",
+      "signature_prop": "jian_sword"
+    },
+    "tran_cung": {
+      "char_id": "tran_cung",
+      "display_name": "Trần Cung",
+      "aliases": [
+        "Công Đài"
+      ],
+      "work": "Tam Quốc Diễn Nghĩa",
+      "faction": "Mưu Sĩ Quân Lữ Bố",
+      "skin_hex": "#FCE6D4",
+      "hair_hex": "#221E1D",
+      "headgear": "scholar_square_hat",
+      "headband_hex": "#526354",
+      "beard_style": "long_scholar_goatee",
+      "beard_hex": "#221E1D",
+      "torso_template": "hanfu_robe",
+      "primary_robe_hex": "#5E6E5D",
+      "secondary_trim_hex": "#F2EFE9",
+      "belt_hex": "#394538",
+      "signature_prop": "folding_fan"
+    },
+    "gia_cat_luong": {
+      "char_id": "gia_cat_luong",
+      "display_name": "Gia Cát Lượng",
+      "aliases": [
+        "Khổng Minh",
+        "Ngọa Long"
+      ],
+      "work": "Tam Quốc Diễn Nghĩa",
+      "faction": "Thừa Tướng Thục Hán",
+      "skin_hex": "#FCE8D8",
+      "hair_hex": "#221E1D",
+      "headgear": "scholar_square_hat",
+      "headband_hex": "#3E7A8C",
+      "beard_style": "long_scholar_goatee",
+      "beard_hex": "#221E1D",
+      "torso_template": "hanfu_robe",
+      "primary_robe_hex": "#F4F6F8",
+      "secondary_trim_hex": "#4E8294",
+      "belt_hex": "#355E6E",
+      "signature_prop": "white_feather_fan"
+    },
+    "trieu_van": {
+      "char_id": "trieu_van",
+      "display_name": "Triệu Vân",
+      "aliases": [
+        "Triệu Tử Long"
+      ],
+      "work": "Tam Quốc Diễn Nghĩa",
+      "faction": "Thục Hán · Ngũ Hổ Tướng",
+      "skin_hex": "#FCE8D8",
+      "hair_hex": "#221E1D",
+      "headgear": "song_general_helmet",
+      "headband_hex": "#4E78A8",
+      "beard_style": "none",
+      "beard_hex": "#221E1D",
+      "torso_template": "lamellar_armor",
+      "primary_robe_hex": "#4E78A8",
+      "secondary_trim_hex": "#E6ECF2",
+      "belt_hex": "#2B4666",
+      "signature_prop": "red_tassel_spear"
+    },
+    "chu_du": {
+      "char_id": "chu_du",
+      "display_name": "Chu Du",
+      "aliases": [
+        "Chu Công Cẩn"
+      ],
+      "work": "Tam Quốc Diễn Nghĩa",
+      "faction": "Đô Đốc Đông Ngô",
+      "skin_hex": "#FCE8D8",
+      "hair_hex": "#221E1D",
+      "headgear": "topknot_headband",
+      "headband_hex": "#B8332A",
+      "beard_style": "none",
+      "beard_hex": "#221E1D",
+      "torso_template": "lamellar_armor",
+      "primary_robe_hex": "#B8382E",
+      "secondary_trim_hex": "#EAE6DF",
+      "belt_hex": "#6E1D17",
+      "signature_prop": "jian_sword"
+    },
+    "ton_kien": {
+      "char_id": "ton_kien",
+      "display_name": "Tôn Kiên",
+      "aliases": [
+        "Giang Đông Mãnh Hổ"
+      ],
+      "work": "Tam Quốc Diễn Nghĩa",
+      "faction": "Giang Đông",
+      "skin_hex": "#F4D4BC",
+      "hair_hex": "#221E1D",
+      "headgear": "song_general_helmet",
+      "headband_hex": "#C9332B",
+      "beard_style": "full_warrior_beard",
+      "beard_hex": "#221E1D",
+      "torso_template": "lamellar_armor",
+      "primary_robe_hex": "#B85D28",
+      "secondary_trim_hex": "#D4C4A8",
+      "belt_hex": "#5E2B12",
+      "signature_prop": "broad_saber_dao"
+    }
+  },
+  "canonical_spelling_corrections": {
+    "Lệnh Hồ Sung": "Lệnh Hồ Xung",
+    "Khang Hi": "Khang Hy",
+    "Ngột Truật": "Kim Ngột Thuật",
+    "Hoàn Nhan Ngột Thuật": "Kim Ngột Thuật",
+    "Thần Điêu Hiệp Lữ": "Thần Điêu Đại Hiệp",
+    "Lã Bố": "Lữ Bố"
+  }
+}

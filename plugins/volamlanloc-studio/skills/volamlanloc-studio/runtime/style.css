@@ -1,0 +1,94 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body {
+  width: 1920px;
+  height: 1080px;
+  overflow: hidden;
+  background: #D4A875;
+  font-family: 'Segoe UI', 'Be Vietnam Pro', 'Nunito', Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+#stage {
+  position: relative;
+  width: 1920px;
+  height: 1080px;
+  overflow: hidden;
+  background: #D4A875;
+}
+#scene-root {
+  position: absolute;
+  inset: 0;
+  width: 1920px;
+  height: 1080px;
+}
+.vll-top-beat {
+  position: absolute;
+  top: 48px;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 52px;
+  font-weight: 900;
+  color: #FFFFFF;
+  letter-spacing: 0.4px;
+  text-align: center;
+  white-space: nowrap;
+  paint-order: stroke fill;
+  -webkit-text-stroke: 10px #2B211B;
+  text-shadow: 0 3px 0 #2B211B;
+  z-index: 30;
+}
+.vll-bottom-tag {
+  position: absolute;
+  bottom: 38px;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 46px;
+  font-weight: 900;
+  color: #FFFFFF;
+  letter-spacing: 0.3px;
+  text-align: center;
+  white-space: nowrap;
+  paint-order: stroke fill;
+  -webkit-text-stroke: 9.5px #2B211B;
+  text-shadow: 0 3px 0 #2B211B;
+  z-index: 30;
+}
+.vll-bottom-tag.crimson {
+  color: #EA4C3B;
+}
+.vll-rank-panel {
+  position: absolute;
+  left: 840px;
+  top: 48%;
+  transform: translateY(-50%);
+  width: 880px;
+  text-align: center;
+  z-index: 25;
+}
+.vll-rank-number {
+  font-size: 96px;
+  font-weight: 900;
+  color: #FFFFFF;
+  paint-order: stroke fill;
+  -webkit-text-stroke: 14px #2B211B;
+  margin-bottom: 14px;
+}
+.vll-rank-sub {
+  font-size: 40px;
+  font-weight: 700;
+  color: #3A2A1D;
+  letter-spacing: 0.2px;
+}
+.flash-overlay {
+  position: absolute;
+  inset: 0;
+  background: #000000;
+  opacity: 0;
+  pointer-events: none;
+  z-index: 60;
+}
+.wipe-curtain {
+  display: none;
+}
+.dynamic-caption {
+  display: none;
+}

@@ -1,0 +1,286 @@
+{
+  "skill_name": "vutudigital-studio",
+  "channel_name": "Misha AI",
+  "channel_urls": [
+    "https://www.facebook.com/vutudigital/reels/",
+    "https://vutudigital.com"
+  ],
+  "cited_source_domains": [
+    "vutudigital.com",
+    "claude.ai",
+    "github.com",
+    "youtube.com"
+  ],
+  "description_triggers": [
+    "làm reel kênh Misha AI",
+    "làm clip Misha AI",
+    "làm reel giới thiệu repo GitHub cho Misha AI",
+    "làm reel phong cách Vũ Tú Digital",
+    "vutudigital-studio"
+  ],
+  "creator_methodology": {
+    "workflow_mode": "pure_code_canvas",
+    "diagnosis_confidence": 0.99,
+    "ranked_candidates": [
+      {
+        "mode": "pure_code_canvas",
+        "weight": 0.94
+      },
+      {
+        "mode": "screen_tutorial_workflow",
+        "weight": 0.06
+      }
+    ],
+    "how_creator_actually_produces": "Hệ thống AI Agent tự động nghiên cứu dữ kiện thật & repo GitHub (chụp trang chủ live + trích xuất ảnh minh họa giao diện thật từ README), viết kịch bản tường minh 40–60 giây đúng thuật ngữ AI/GitHub (sao trên GitHub, token, repo), tổng hợp giọng đọc Creator tự nhiên vieneu:Adam bựa 48 kHz (+14% speed, 0% BGM, -14.0 LUFS) kết hợp 4 tiếng UI Foley (pop, ding, whoosh, click), và dựng 100% bằng Code HTML/CSS/SVG trên khung dọc 1080x1920 @ 30fps nền Sổ Tay Giấy Chấm Kem Neo-Brutalist (#F2EDE2, tắt sub đáy mặc định), chốt bằng thẻ CTA mở vutuRepoSearchCta hướng dẫn tìm thẳng tên repo trên GitHub + thuyết phục Like/Bình luận/Theo dõi để nhận đề xuất mẹo AI.",
+    "expected_user_input": "Chủ đề công cụ AI / repo GitHub nhiều sao / mẹo AI thực chiến cho kênh Misha AI (cung cấp trực tiếp tên repo để người xem tự tìm, không bắt comment từ khóa nhận link).",
+    "source_modules": [
+      "primary_research_ledger",
+      "svg_logo_and_vector_cast_pack"
+    ],
+    "diagnostic_evidence": [
+      "100% locked_code_graphic_share trên các mẫu top viral 109K (1699120611577904), 51K (1317176867207056) và mẫu mới nhất (1171468868687691).",
+      "Chính chủ kênh xác nhận trong caption & lời thoại clip 109K view: 'Claude tự viết kịch bản, giọng đọc, storyboard, hiệu ứng âm thanh, rồi dựng từng khung hình bằng code. Clip này mình cũng làm theo cách đó, theo đúng style VUTU.'",
+      "0% BGM trên cả 5/5 clip mẫu, chuẩn hóa âm lượng đúng -14.0 LUFS, dẫn nhịp bằng UI Foley (pop, ding, whoosh, click)."
+    ]
+  },
+  "content_pillars": [
+    {
+      "id": "pillar_1_ai_workflow_showcase",
+      "name": "Giới Thiệu Repo GitHub AI & Công Cụ AI Miễn Phí (45–56s — Dòng chủ lực Misha AI)",
+      "when_to_use": "Khi giới thiệu 1 skill, repo GitHub, công cụ hoặc quy trình 3–5 bước giúp AI tự làm video, slide, web, báo cáo.",
+      "core_scenes": [
+        "vutuHookStack",
+        "vutuPainStrike",
+        "vutuRepoSkillCard",
+        "vutuRepoMediaShowcase",
+        "vutuStyleBentoGrid",
+        "vutuPromptBox",
+        "vutuChecklistCard",
+        "vutuCodeTimeline",
+        "vutuCounterProgress",
+        "vutuStatementStack",
+        "vutuRepoSearchCta"
+      ]
+    },
+    {
+      "id": "pillar_2_numbered_series_course",
+      "name": "Series Học AI Từ Số 0 Có Đánh Số Tập Day X/15 (60–93s — Kỷ lục 87K & 49K view)",
+      "when_to_use": "Khi làm chuỗi bài học nhập môn / thực chiến có đánh số Tập/Day (Day 1..15) kèm bài tập 5 phút cuối clip.",
+      "core_scenes": [
+        "vutuSeriesDayIntro",
+        "vutuCompareDiff",
+        "vutuPromptAnatomy4Part",
+        "vutuChecklistCard",
+        "vutuRepoSearchCta"
+      ]
+    },
+    {
+      "id": "pillar_3_case_study_revenue",
+      "name": "Giải Phẫu Case Study Kênh AI / Tăng Trưởng & Bài Toán Chi Phí (45–58s)",
+      "when_to_use": "Khi mổ xẻ một kênh YouTube/TikTok/IG tăng trưởng nhanh bằng AI hoặc bóc sổ chi phí sản xuất bằng AI rồi tách thành 3 bước làm theo.",
+      "core_scenes": [
+        "vutuHookStack",
+        "vutu3dBarChart",
+        "vutuRevenueCalc",
+        "vutuStepBootstrapper",
+        "vutuRepoSearchCta"
+      ]
+    },
+    {
+      "id": "pillar_4_ai_daily_digest",
+      "name": "Bản Tin AI Đáng Chú Ý Hôm Nay (40–55s)",
+      "when_to_use": "Khi điểm nhanh 3–5 tin AI mới nhất trong 40–55 giây, mỗi tin gắn đúng 1 việc thực tế áp dụng được ngay.",
+      "core_scenes": [
+        "vutuHookStack",
+        "vutuDailyNewsStack",
+        "vutuRepoSearchCta"
+      ]
+    }
+  ],
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "crf": 17,
+    "orientation": "vertical_9_16",
+    "min_hero_image_width_px": 900,
+    "safe_zone_padding": {
+      "top_px": 118,
+      "right_px": 64,
+      "bottom_px": 250,
+      "left_px": 64
+    }
+  },
+  "source_strategy_locks": {
+    "measured_video_broll_share": 0.0,
+    "measured_still_photo_share": 0.0,
+    "measured_code_graphic_share": 1.0,
+    "min_video_broll_scene_ratio": 0.0,
+    "forbid_external_photos_in_pure_canvas": false,
+    "max_continuous_film_clip_sec": 30.0,
+    "forbid_burned_subtitles_in_broll": true,
+    "require_verified_article_urls": true
+  },
+  "pacing_locks": {
+    "hook_beat_sec": 0.65,
+    "body_beat_sec": 0.85,
+    "max_static_hold_sec": 3.2,
+    "max_words_per_beat": 12,
+    "hard_cut_share": 0.72,
+    "flash_share": 0.28,
+    "visual_lead_sec": 0.08
+  },
+  "design_tokens": {
+    "bg_primary": "#F2EDE2",
+    "bg_surface": "#FFFDF8",
+    "ink_border": "#1A1A1A",
+    "accent_primary": "#F7DF4B",
+    "accent_secondary": "#EB6A50",
+    "pastel_lavender": "#B9AEFA",
+    "pastel_mint": "#98E4CC",
+    "pastel_coral": "#F6AFA2",
+    "accent_blue": "#5263F3",
+    "text_primary": "#1A1A1A",
+    "text_muted": "#6E685F",
+    "heading_font": "'Be Vietnam Pro', 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif",
+    "serif_font": "'Playfair Display', 'Georgia', 'Times New Roman', serif",
+    "body_font": "'Be Vietnam Pro', 'Segoe UI', Roboto, Arial, sans-serif",
+    "mono_font": "'JetBrains Mono', 'Consolas', monospace",
+    "hardsub_enabled": false,
+    "subtitle_mode": "none",
+    "show_bottom_marquee": false,
+    "marquee_text": "MISHA AI ♦ CÔNG CỤ AI MỚI ♦ MÃ NGUỒN MỞ MIỄN PHÍ ♦ DỄ HIỂU DÙNG NGAY ♦",
+    "target_onscreen_words_median": 14.0,
+    "watermark_text": "MISHA AI",
+    "brand_badge_sub": "AI",
+    "thumbnail_border_hex": "#F2EDE2"
+  },
+  "audio_locks": {
+    "use_aroll_native_voice_when_provided": false,
+    "default_voice": "vieneu:Adam bựa",
+    "alternate_voices": [
+      "vieneu:Trúc Ly",
+      "vieneu:Thiện Minh",
+      "vieneu_clone:assets/voices/personal_voice_8s.wav"
+    ],
+    "tts_temperature": 0.58,
+    "edge_fallback_voice": "vi-VN-NamMinhNeural",
+    "tts_rate": "+14%",
+    "target_syllables_per_min": 224.0,
+    "voice_f0_benchmark_hz": 145.0,
+    "clause_pause_sec": 0.15,
+    "sentence_pause_sec": 0.22,
+    "question_pause_sec": 0.27,
+    "scene_pause_sec": 0.32,
+    "has_bgm": false,
+    "bgm_bpm": 0.0,
+    "bgm_key": "none",
+    "bgm_under_voice_db": -90.0,
+    "bgm_bumper_db": -90.0,
+    "sfx_mode": "vutu_ui_foley_48k",
+    "sfx_volume_db": -27.5,
+    "target_lufs": -14.0
+  },
+  "script_dna": {
+    "self_pronoun": "mình",
+    "audience_vocatives": [
+      "bạn",
+      "các bạn"
+    ],
+    "colloquial_connectors": [
+      "nhưng bạn chưa biết",
+      "bạn chỉ cần",
+      "chỉ cần 3 bước",
+      "còn khác ở đâu?",
+      "bắt đầu thôi",
+      "và bạn làm được y vậy",
+      "lúc này"
+    ],
+    "regional_particles": [
+      "luôn",
+      "nè",
+      "nha",
+      "nhé"
+    ],
+    "rehook_questions_per_min": 0.84,
+    "data_evidence_sentence_share": 0.66,
+    "opening_ritual_steps": [
+      "Nhịp 1 (0.0s – 2.8s): Nổ ngay Kết quả cụ thể + Con số gây tò mò trong câu đầu tiên dưới 16 chữ (0 lời chào! Ví dụ: 'Gõ 1 câu, Claude dựng ra clip 30 giây' hoặc 'Kênh mới 9 ngày tuổi, 5 video đã có 22.000 sub').",
+      "Nhịp 2 (2.8s – 6.8s): Gạch bỏ 3 nỗi đau / rào cản cũ ('không mở CapCut, không quay mặt, không thuê editor') hoặc đưa bằng chứng con số thật.",
+      "Nhịp 3 (6.8s+): Mở rèm chéo (Diagonal Pastel Wipe + tiếng whoosh) bước thẳng vào cấu trúc đánh số rõ ràng ('chỉ cần 3 bước: Bước 1... Bước 2... Bước 3...')."
+    ],
+    "outro_signature": "Trao giá trị mở 100% (không giấu link bắt comment từ khóa): 'Bạn chỉ cần lên GitHub tìm đúng tên repo [owner/repo] trên màn hình là tải về dùng miễn phí ngay. Nếu thấy hữu ích, bạn thả giúp mình 1 like, để lại bình luận và theo dõi Misha AI để được đề xuất thêm nhiều mẹo AI hay nhé.'",
+    "forbidden_phrases_regex": [
+      "\\bxin\\s+chào\\s+(quý\\s+vị|các\\s+bạn|mọi\\s+người)\\b",
+      "\\bchào\\s+mừng\\s+các\\s+bạn\\s+đến\\s+với\\b",
+      "\\btóm\\s+lại\\s+chúng\\s+ta\\s+có\\s+thể\\s+thấy\\b",
+      "\\btrong\\s+video\\s+ngày\\s+hôm\\s+nay\\s+chúng\\s+ta\\s+sẽ\\b",
+      "#(fyp|viral|foryou|foryoupage)\\b"
+    ],
+    "rewrite_examples": [
+      {
+        "bad_textbook": "Xin chào các bạn, hôm nay chúng ta sẽ cùng tìm hiểu cách sử dụng công cụ AI Claude để tạo video ngắn.",
+        "good_channel_voice": "Gõ 1 câu, Claude dựng ra clip 30 giây khung 9:16. Không mở CapCut, không quay mặt, không thuê editor — chỉ cần 3 bước."
+      },
+      {
+        "bad_textbook": "Khi viết câu lệnh cho AI, các bạn cần cung cấp đầy đủ thông tin ngữ cảnh để kết quả chính xác hơn.",
+        "good_channel_voice": "Câu lệnh tốt có đúng 4 phần: bối cảnh, việc cần làm, định dạng và một ví dụ. Thiếu 4 phần này thì kết quả ra chung chung, hãng nào dùng cũng được."
+      },
+      {
+        "bad_textbook": "Kênh YouTube này đã đạt được doanh thu quảng cáo rất ấn tượng dù mới thành lập chưa lâu.",
+        "good_channel_voice": "Nhìn kênh Paper Billions nè: mới 9 ngày tuổi, 5 video mà đã có 22.000 người đăng ký và gần 6 triệu lượt xem — đáng giá khoảng 17.000 đô."
+      },
+      {
+        "bad_textbook": "Nếu các bạn quan tâm đến tài liệu này, hãy bình luận chữ VOICE phía dưới video để tôi gửi đường dẫn tải nhé.",
+        "good_channel_voice": "Bạn lên GitHub tìm đúng tên repo trên màn hình là tải về miễn phí ngay. Thấy hữu ích, bạn thả giúp mình 1 like, để lại bình luận và theo dõi Misha AI để được đề xuất thêm nhiều mẹo AI hay mỗi ngày."
+      }
+    ],
+    "pronunciation_map": {
+      "AI": "A I",
+      "Agent": "ây dần",
+      "ChatGPT": "Chát G P T",
+      "Claude": "Cờ lo",
+      "CapCut": "Cáp Cắt",
+      "PowerPoint": "Pao ơ Poin",
+      "YouTube": "Diu Túp",
+      "Facebook": "Phây Búc",
+      "Instagram": "In xờ ta gờ ram",
+      "TikTok": "Tíc Tóc",
+      "Google": "Gu Gồ",
+      "GitHub": "Gít Hấp",
+      "repo": "rê pô",
+      "like": "lai",
+      "star": "sờ ta",
+      "local": "lô cồ",
+      "Cursor": "Cơ Sơ",
+      "Misha": "Mi Sa",
+      "ElevenLabs": "I le vần Láp",
+      "VoiceStudio": "Voi Xờ Tu Đi Ô",
+      "HyperFrames": "Hai Pơ Phờ Rêm",
+      "HeyGen": "Hây Ghen",
+      "Caveman": "Cây Mân",
+      "UI": "U I",
+      "UX": "U Ích",
+      "Pro Max": "Pờ Rô Mắc",
+      "VOICE": "Voi",
+      "VIDEO": "vi đê ô",
+      "WEB": "oép",
+      "Excel": "Ếch Xeo",
+      "MP4": "Mờ Pê bốn",
+      "MKT": "Mờ Ca Tê",
+      "USD": "đô la"
+    },
+    "ai_character_bible": {
+      "mascot_description": "Nhân vật nữ Marketer 3D chibi dễ thương của VUTU Digital: tóc nâu dài uốn gợn sóng nhẹ, mặc áo blazer/cardigan nâu be công sở tối giản + áo sơ mi trắng + quần tây kem, cầm laptop bạc hoặc que chỉ bảng, phong cách 3D clay/chibi mịn sáng trên nền tách trong suốt."
+    }
+  },
+  "forensic_evidence_summary": {
+    "samples_analyzed": 5,
+    "catalog_reels_scanned": 50,
+    "top_outlier_views": 109000,
+    "median_catalog_views": 308.5,
+    "max_outlier_ratio": 353.32,
+    "total_minutes_analyzed": 4.75,
+    "total_words_mined": 1063
+  }
+}

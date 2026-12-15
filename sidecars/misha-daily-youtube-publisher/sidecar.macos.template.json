@@ -1,0 +1,24 @@
+{
+  "builtin": "schedule",
+  "args": [
+    "CRON_TZ=Asia/Ho_Chi_Minh 30 11,19 * * *",
+    "agentapi",
+    "new-conversation",
+    "--",
+    "[TỰ ĐỘNG 11:30 & 19:30 HẰNG NGÀY (2 CLIP/NGÀY — macOS) — MISHA TÓM TẮT: KIỂM TRA & CÔNG KHAI VIDEO YOUTUBE QUA CLOAKBROWSER]\n1. Kiểm tra danh sách video đến giờ đăng / đã hẹn lịch:\n   \"{{HOME}}/.gemini/tools/rea-video/.venv/bin/python\" \"{{FACTORY_DIR}}/misha-tom-tat/_automation/scripts/queue_manager.py\" ready\n   Nếu ready_items trống, kiểm tra thêm queue_manager.py status và báo rõ tiến độ.\n2. Xử lý theo trạng thái bằng CloakBrowser:\n   - Nếu trạng thái là 'scheduled': chạy \"{{HOME}}/.gemini/tools/youtube-browser/.venv/bin/python\" \"{{FACTORY_DIR}}/misha-tom-tat/_automation/scripts/youtube_cloak_uploader.py\" --verify-published <job_id> rồi mở ảnh chụp xác nhận xem video đã tự chuyển sang Công khai (Public) & sạch bản quyền chưa -> nếu sạch gọi queue_manager.py mark-published <job_id> --youtube-url \"<url>\" --checks-status clean.\n   - Nếu trạng thái là 'ready_to_publish' (chưa upload): chạy ngay \"{{HOME}}/.gemini/tools/youtube-browser/.venv/bin/python\" \"{{FACTORY_DIR}}/misha-tom-tat/_automation/scripts/youtube_cloak_uploader.py\" --upload <job_id> --publish-now.\n   - Nếu báo LOGIN_REQUIRED: dừng ngay và báo người dùng chạy --login.\n3. Kiểm tra queue_manager.py status để báo luôn tiến độ các bộ truyện kế tiếp trong lịch 2 clip/ngày (11:30 & 19:30).\n4. Báo cáo ngắn gọn tiếng Việt: tên video, link YouTube, trạng thái Public & bản quyền, và các slot tiếp theo."
+  ],
+  "restart_policy": "always",
+  "display_name": "Misha Daily YouTube Publisher (11:30 & 19:30 macOS)",
+  "description": "Twice daily at 11:30 AM and 19:30 PM (Asia/Ho_Chi_Minh) on macOS, verifies scheduled YouTube Studio videos went Public cleanly (or uploads and publishes ready_to_publish bundles) on Misha Tóm Tắt via CloakBrowser persistent profile.",
+  "agent_permissions": {
+    "workspace_uris": [
+      "file://{{FACTORY_DIR}}/misha-tom-tat"
+    ],
+    "access_grants": [
+      "command({{HOME}}/.gemini/tools/rea-video/.venv/bin/python)",
+      "command({{HOME}}/.gemini/tools/youtube-browser/.venv/bin/python)",
+      "read_file({{FACTORY_DIR}}/misha-tom-tat/_automation)",
+      "write_file({{FACTORY_DIR}}/misha-tom-tat/_automation)"
+    ]
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "name": "vutudigital-studio",
+  "displayName": "Misha AI Reels Studio",
+  "version": "2.1.0",
+  "description": "Hệ thống dành cho AI Agent tự động sản xuất Reels dọc 1080x1920 @ 30fps của kênh Misha AI: tích hợp 2 skill nghiên cứu sự thật/GitHub repo (chụp số sao live + trích xuất ảnh minh họa giao diện thật của repo) & viết kịch bản tường minh 40-60s đúng thuật ngữ AI (sao trên GitHub, token, repo) kèm CTA mở tìm trực tiếp tên repo + dựng animation Neo-Brutalist bằng code với giọng Creator tự nhiên / nhân bản giọng cá nhân.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Tìm các repo AI mới nhiều sao trên GitHub và làm 3-4 clip Reels 40-60s hoàn chỉnh cho kênh Misha AI",
+    "Nghiên cứu 1 repo AI trên GitHub, lấy ảnh minh họa giao diện thật và viết kịch bản chuẩn thuật ngữ cho Misha AI",
+    "Dựng trọn gói clip Reel dọc 1080x1920 @ 30fps thương hiệu Misha AI kèm ảnh chụp GitHub live và CTA tìm thẳng tên repo"
+  ]
+}

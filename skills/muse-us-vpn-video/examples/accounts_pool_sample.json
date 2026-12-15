@@ -1,0 +1,16 @@
+{
+  "pool_name": "Muse AI US Video Account Pool",
+  "accounts": [
+    {
+      "email": "your_account_1@yourdomain.com",
+      "mailbox_url": "https://tempmail.id.vn/guest/inbox/00000000-0000-0000-0000-000000000000",
+      "provider": "tempmail_id_vn",
+      "status": "active",
+      "note": "Ready",
+      "profile_dir": "profiles/your_account_1",
+      "total_images": 0,
+      "total_videos": 0,
+      "last_used_at": null
+    }
+  ]
+}
