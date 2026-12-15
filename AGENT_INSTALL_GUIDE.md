@@ -33,9 +33,11 @@ Script `install_macos.sh` sẽ tự động làm toàn bộ các việc sau:
 4. Copy trọn bộ **3 Plugins** (`caibat-studio`, `volamlanloc-studio`, `vutudigital-studio`) vào `~/.gemini/config/plugins/`.
 5. Copy trọn bộ **8 Skills** (`al-anime-scriptwriter`, `manga-recap`, `clone-youtube`, `canvas-explainer`, `rea-video`, `muse-us-vpn-video`, `video-use`, `video-use-remote`) vào `~/.gemini/config/skills/`.
 6. Khởi tạo thư mục vận hành tự động tại `~/YouTubeFactory/misha-tom-tat/_automation/` (kèm `scripts/`, `misha_branding/`, `queue.json`, `state.json`).
-7. Cài đặt 2 **Antigravity Sidecars 24/7** vào `~/.gemini/config/sidecars/`:
-   - `misha-daily-manga-producer` (`17:30` giờ VN hằng ngày)
-   - `misha-daily-youtube-publisher` (`11:30` & `19:30` giờ VN hằng ngày)
+7. Cài đặt và **TỰ ĐỘNG BẬT SẴN (`enabled: true`)** 3 **Antigravity Sidecars 24/7** + 3 **Plugins** trong `~/.gemini/config/config.json` (mở Antigravity lên là toàn bộ lịch cron đã có sẵn và chạy ngay):
+   - `mac-agent-daily-healthcheck` (`08:00` giờ VN hằng ngày — kiểm tra ổ đĩa, hàng đợi, lịch sử đăng)
+   - `misha-daily-manga-producer` (`17:30` giờ VN hằng ngày — sản xuất full video & hẹn lịch)
+   - `misha-daily-youtube-publisher` (`11:30` & `19:30` giờ VN hằng ngày — xác minh Public & bản quyền)
+8. Chạy `optimize_mac_agent_247.sh`: cài **LaunchAgent tự mở Antigravity khi bật máy Mac**, tắt **App Nap**, và chặn **Spotlight** quét thư mục render `~/YouTubeFactory`.
 
 ---
 

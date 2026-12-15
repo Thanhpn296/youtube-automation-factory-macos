@@ -2,7 +2,7 @@
 set -euo pipefail
 
 # ==============================================================================
-# YouTube Multi-Channel Automation Factory â€” macOS Apple Silicon (M1..M6) Setup
+# YouTube Multi-Channel Automation Factory Ã¢â‚¬â€ macOS Apple Silicon (M1..M6) Setup
 # ==============================================================================
 # Installs all 5 channel suites, shared video skills, Python virtualenvs
 # (Apple Silicon MPS + CloakBrowser/Playwright), FFmpeg VideoToolbox, and
@@ -24,7 +24,7 @@ MISHA_ROOT="$FACTORY_DIR/misha-tom-tat"
 AUTO_DIR="$MISHA_ROOT/_automation"
 
 echo "================================================================"
-echo "  YouTube Automation Factory â€” macOS Apple Silicon Installer"
+echo "  YouTube Automation Factory Ã¢â‚¬â€ macOS Apple Silicon Installer"
 echo "================================================================"
 echo "  Repo dir    : $REPO_DIR"
 echo "  Gemini cfg  : $GEMINI_CFG"
@@ -99,7 +99,7 @@ for skill_dir in "$REPO_DIR"/skills/*; do
   cp -R "$skill_dir" "$GEMINI_CFG/skills/$name"
 done
 
-# 6. Install Misha TÃ³m Táº¯t automation runtime folder
+# 6. Install Misha TÃƒÂ³m TÃ¡ÂºÂ¯t automation runtime folder
 echo "[6/7] Setting up automation workspace at $MISHA_ROOT ..."
 mkdir -p "$AUTO_DIR/scripts" "$AUTO_DIR/logs" "$AUTO_DIR/ready_to_publish" "$MISHA_ROOT/misha_branding"
 cp -R "$REPO_DIR/automation/scripts/." "$AUTO_DIR/scripts/"
@@ -130,8 +130,8 @@ else
 fi
 
 # 7. Install 24/7 Antigravity Sidecars (macOS templates rendered with real paths)
-echo "[7/7] Installing Antigravity 24/7 sidecars into $GEMINI_CFG/sidecars ..."
-for sc in misha-daily-manga-producer misha-daily-youtube-publisher; do
+echo "[7/9] Installing Antigravity 24/7 sidecars into $GEMINI_CFG/sidecars ..."
+for sc in misha-daily-manga-producer misha-daily-youtube-publisher mac-agent-daily-healthcheck; do
   mkdir -p "$GEMINI_CFG/sidecars/$sc"
   render_template \
     "$REPO_DIR/sidecars/$sc/sidecar.macos.template.json" \
@@ -139,14 +139,24 @@ for sc in misha-daily-manga-producer misha-daily-youtube-publisher; do
   echo "      + Sidecar: $sc"
 done
 
+# 8. Auto-register & enable plugins + cron sidecars in ~/.gemini/config/config.json
+echo "[8/9] Auto-enabling plugins and 24/7 cron sidecars in $GEMINI_CFG/config.json ..."
+FACTORY_DIR="$FACTORY_DIR" "$PY311" "$REPO_DIR/tools/register_antigravity_config.py"
+
+# 9. Apply Mac mini 24/7 Agent optimizations (LaunchAgent autostart, App Nap off, Spotlight exclude)
+echo "[9/9] Applying Mac mini 24/7 autostart & optimization..."
+chmod +x "$REPO_DIR/optimize_mac_agent_247.sh"
+FACTORY_DIR="$FACTORY_DIR" "$REPO_DIR/optimize_mac_agent_247.sh"
+
 echo ""
 echo "================================================================"
 echo "  INSTALLATION COMPLETE!"
 echo "================================================================"
 echo "Next steps (one-time manual setup on Mac mini M6):"
-echo "  1. Sign in to YouTube Studio once via CloakBrowser:"
+echo "  1. Enable 24/7 no-sleep & auto-restart after power loss (sudo):"
+echo "     sudo pmset -a sleep 0 disksleep 0 displaysleep 10 womp 1 autorestart 1"
+echo "  2. Sign in to YouTube Studio once via CloakBrowser:"
 echo "     \"$TOOLS_DIR/youtube-browser/.venv/bin/python\" \"$AUTO_DIR/scripts/youtube_cloak_uploader.py\" --login"
-echo "  2. Keep Mac mini awake 24/7 (System Settings -> Energy -> Prevent automatic sleeping,"
-echo "     or run: sudo pmset -a sleep 0 disksleep 0 displaysleep 10)"
-echo "  3. Restart Antigravity so it reloads all plugins, skills, and 24/7 sidecars."
+echo "  3. Restart Antigravity â€” all 3 plugins, 8 skills, and 3 cron sidecars"
+echo "     (08:00 healthcheck, 11:30 & 19:30 publisher, 17:30 producer) will be active immediately!"
 echo "================================================================"

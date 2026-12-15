@@ -1,0 +1,23 @@
+{
+  "builtin": "schedule",
+  "args": [
+    "CRON_TZ=Asia/Ho_Chi_Minh 0 8 * * *",
+    "agentapi",
+    "new-conversation",
+    "--",
+    "[TỰ ĐỘNG 08:00 HẰNG NGÀY (macOS 24/7 WATCHDOG) — KIỂM TRA SỨC KHỎE MÁY MAC MINI & HÀNG ĐỢI YOUTUBE]\n1. Kiểm tra dung lượng ổ cứng trống (cảnh báo ngay nếu còn dưới 40 GB):\n   df -h \"{{FACTORY_DIR}}\"\n2. Kiểm tra trạng thái hàng đợi sản xuất & các slot đăng YouTube 11:30 / 19:30:\n   \"{{HOME}}/.gemini/tools/rea-video/.venv/bin/python\" \"{{FACTORY_DIR}}/misha-tom-tat/_automation/scripts/queue_manager.py\" status\n3. Kiểm tra 3 dòng gần nhất của publish_history.json (nếu có) xem hôm qua có lỗi bản quyền hoặc lỗi upload nào không.\n4. Báo cáo siêu ngắn gọn bằng tiếng Việt (4 gạch đầu dòng): dung lượng trống, số tập còn trong hàng đợi, lịch đăng hôm nay, và cảnh báo nếu cần hành động."
+  ],
+  "restart_policy": "always",
+  "display_name": "Mac Mini 24/7 Agent Healthcheck (08:00)",
+  "description": "Every morning at 08:00 (Asia/Ho_Chi_Minh), checks Mac mini free disk space, YouTube production queue status, and recent publish history.",
+  "agent_permissions": {
+    "workspace_uris": [
+      "file://{{FACTORY_DIR}}/misha-tom-tat"
+    ],
+    "access_grants": [
+      "command({{HOME}}/.gemini/tools/rea-video/.venv/bin/python)",
+      "command(df)",
+      "read_file({{FACTORY_DIR}}/misha-tom-tat/_automation)"
+    ]
+  }
+}
